@@ -38,6 +38,8 @@
       button.classList.toggle('is-active', active);
       button.setAttribute('aria-pressed', String(active));
     });
+    var readout = document.getElementById('theme-readout');
+    if (readout) readout.textContent = 'WINDOW: ' + name.toUpperCase();
     store('portoweb:theme', name);
     if (announce) say('Window color ' + theme.label + ' selected');
   }
@@ -48,6 +50,15 @@
     });
   });
   applyTheme(read('portoweb:theme') || 'mako', false);
+
+  var optionsToggle = document.getElementById('options-toggle');
+  var controlsPanel = document.getElementById('site-controls');
+  if (optionsToggle && controlsPanel) {
+    optionsToggle.addEventListener('click', function () {
+      var open = controlsPanel.classList.toggle('is-open');
+      optionsToggle.setAttribute('aria-expanded', String(open));
+    });
+  }
 
   /* ---------- Optional Web Audio menu blips (off by default) ---------- */
   var audioContext = null;
@@ -131,6 +142,12 @@
   }
 
   /* ---------- Highlight the section being read ---------- */
+  window.addEventListener('scroll', function () {
+    if (window.scrollY < 180) {
+      navLinks.forEach(function (link) { link.classList.remove('is-current'); });
+    }
+  }, { passive: true });
+
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
   if ('IntersectionObserver' in window && navLinks.length) {
     var sectionObserver = new IntersectionObserver(function (entries) {
@@ -151,13 +168,39 @@
   var form = document.getElementById('contact-form');
   var status = document.getElementById('form-status');
   if (form) {
+    var inputs = Array.prototype.slice.call(form.querySelectorAll('input, textarea'));
+    inputs.forEach(function (input) {
+      input.addEventListener('input', function () {
+        input.removeAttribute('aria-invalid');
+        if (status) status.textContent = '';
+      });
+      input.addEventListener('invalid', function () {
+        input.setAttribute('aria-invalid', 'true');
+        if (status) status.textContent = input.id === 'cf-email'
+          ? 'ENTER A VALID EMAIL ADDRESS.'
+          : input.id === 'cf-name' ? 'ENTER YOUR NAME.' : 'WRITE A MESSAGE.';
+      });
+    });
+
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       var data = new FormData(form);
       var name = String(data.get('name') || '').trim();
       var email = String(data.get('email') || '').trim();
       var message = String(data.get('message') || '').trim();
-      if (!name || !email || !message) return;
+      var firstInvalid = null;
+
+      inputs.forEach(function (input) { input.removeAttribute('aria-invalid'); });
+
+      function reject(input, text) {
+        input.setAttribute('aria-invalid', 'true');
+        if (status) status.textContent = text;
+        if (!firstInvalid) firstInvalid = input;
+      }
+      if (!name) reject(document.getElementById('cf-name'), 'ENTER YOUR NAME.');
+      if (!email || !/^\S+@\S+\.\S+$/.test(email)) reject(document.getElementById('cf-email'), 'ENTER A VALID EMAIL ADDRESS.');
+      if (!message) reject(document.getElementById('cf-message'), 'WRITE A MESSAGE.');
+      if (firstInvalid) { firstInvalid.focus(); return; }
 
       var subject = 'Portfolio message from ' + name;
       var body = message + '\n\nFrom: ' + name + '\nEmail: ' + email;
@@ -165,7 +208,7 @@
       window.location.href = 'mailto:ringganovalll@gmail.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       window.setTimeout(function () {
-        if (status) status.textContent = 'MESSAGE READY IN YOUR EMAIL APP.';
+        if (status) status.textContent = 'IF NOTHING OPENS, EMAIL ME AT ringganovalll@gmail.com.';
       }, 1200);
     });
   }

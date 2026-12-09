@@ -67,7 +67,7 @@ you want it shown.
 
 - Window color swatches: five four-corner gradient presets saved to `localStorage`.
 - SOUND button: Web Audio menu blips, off by default, saved locally.
-- Project rows use `<details>`, so case studies and screenshots open in place.
+- Each project row links to its own case-study page in `projects/`; galleries and links live there.
 - Message log types once when scrolled into view; disabled under `prefers-reduced-motion`.
 - Visible focus styles, skip link, form labels, and ARIA announcements included.
 

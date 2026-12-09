@@ -24,12 +24,13 @@
         <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
       </a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="../index.html#about">ABOUT</a>
+        <a href="../index.html#about">FIELD NOTES</a>
         <a class="is-current" href="../index.html#work">PROJECTS</a>
-        <a href="../index.html#skills">SKILLS</a>
-        <a href="../index.html#contact">CONTACT</a>
+        <a href="../index.html#skills">MATERIA</a>
+        <a href="../index.html#contact">NAME ENTRY</a>
       </nav>
-      <div class="controls">
+      <button class="pixel-btn options-toggle" id="options-toggle" type="button" aria-expanded="false" aria-controls="site-controls">OPTIONS</button>
+      <div class="controls" id="site-controls">
         <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
         <div class="swatches" role="group" aria-label="Window color">
           <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
@@ -38,24 +39,28 @@
           <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
           <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
         </div>
+          <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
       </div>
     </div>
   </header>
 
   <main class="page case-page" id="top">
-    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 01 <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 01 <span class="sep">//</span> Beat 'Em Fold <span class="sep">//</span> <a href="#top">TOP</a> <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
 
     <section class="win case-hero" aria-labelledby="case-title">
-      <div class="win__bar"><span>FILE 01 — BEAT'EM FOLD</span><span class="win__bar-meta">YANESA / 01</span></div>
+      <div class="win__bar"><span>FILE 01 — BEAT'EM FOLD</span><span class="win__bar-meta">YANESA / 01</span>
+          </div>
       <div class="case-hero__grid">
         <div>
-          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> RELEASED — DESKTOP & WEB</p>
           <h1 class="case-title" id="case-title">Beat 'Em Fold</h1>
+          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> RELEASED — DESKTOP & WEB</p>
           <p class="case-tagline">Every landed hit draws a card. Build a poker hand while the fight keeps moving, then cash it in for an attack.</p>
-          <div class="case-tags">            <span>Godot 4</span>
+          <div class="case-tags">
+            <span>Godot 4</span>
             <span>GDScript</span>
             <span>Game Design</span>
-            <span>Solo project</span></div>
+            <span>Solo project</span>
+          </div>
           <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/BeatEmFold/releases" target="_blank" rel="noopener noreferrer">DOWNLOAD BUILD</a>
           <a class="pixel-btn" href="https://github.com/NessaRNG/BeatEmFold" target="_blank" rel="noopener noreferrer">SOURCE CODE</a></div>
         </div>
@@ -133,7 +138,7 @@
             <div><dt>MY ROLE</dt><dd>Solo developer</dd></div>
             <div><dt>STATUS</dt><dd>RELEASED — DESKTOP & WEB</dd></div>
             <div><dt>PLATFORM</dt><dd>Linux, Windows, Web</dd></div>
-            <div><dt>STACK</dt><dd>Godot 4, GDScript, Git, GitHub Actions</dd></div>
+            <div><dt>DELIVERABLE</dt><dd>Linux, Windows and web builds</dd></div>
                         <div><dt>REPOSITORY</dt><dd><a href="https://github.com/NessaRNG/BeatEmFold" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/BeatEmFold</a></dd></div>
             <div><dt>RELEASE</dt><dd><a href="https://github.com/NessaRNG/BeatEmFold/releases" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/BeatEmFold/releases</a></dd></div>
           </dl>
@@ -143,6 +148,14 @@
           <nav class="case-pager" aria-label="Other projects">
             <a href="hacktoberfest-2024.html">← Hacktoberfest 2024</a>
             <a href="slime-shooter.html">Slime Shooter →</a>
+            <div class="case-files">
+            <a href="beat-em-fold.html" class="is-active">01 Beat 'Em Fold</a>
+            <a href="slime-shooter.html">02 Slime Shooter</a>
+            <a href="granblueparty.html">03 GranblueParty</a>
+            <a href="budgethink.html">04 BudgeThink</a>
+            <a href="resq-disaster-crawler.html">05 ResQ: Disaster Crawler</a>
+            <a href="hacktoberfest-2024.html">06 Hacktoberfest 2024</a>
+            </div>
           </nav>
         </div>
       </aside>

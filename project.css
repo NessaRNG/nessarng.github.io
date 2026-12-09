@@ -43,7 +43,7 @@
 }
 .case-cover figcaption {
   margin-top: 9px;
-  font-family: var(--pixel); font-size: 9px;
+  font-family: var(--pixel); font-size: 10px;
   line-height: 1.5; letter-spacing: .04em; color: var(--dim);
 }
 .case-cover__placeholder {
@@ -54,7 +54,7 @@
 }
 .case-cover__placeholder .materia { width: 54px; height: 54px; }
 .placeholder-label {
-  font-family: var(--pixel); font-size: 9px;
+  font-family: var(--pixel); font-size: 10px;
   letter-spacing: .1em; color: var(--dim);
 }
 
@@ -110,7 +110,7 @@
 }
 .case-gallery figcaption {
   margin-top: 8px;
-  font-family: var(--pixel); font-size: 9px;
+  font-family: var(--pixel); font-size: 10px;
   letter-spacing: .05em; color: var(--dim);
 }
 
@@ -125,7 +125,7 @@
 }
 .facts div { display: grid; gap: 5px; }
 .facts dt {
-  font-family: var(--pixel); font-size: 9px;
+  font-family: var(--pixel); font-size: 10px;
   letter-spacing: .08em; color: var(--label);
 }
 .facts dd {
@@ -133,12 +133,15 @@
   color: var(--ink); overflow-wrap: anywhere;
 }
 .facts dd a { font-size: 13px; color: var(--label-hi); overflow-wrap: anywhere; word-break: break-all; }
+.case-files { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 2px solid var(--bevel-inner); }
+.case-files a { font-family: var(--pixel); font-size: 10px; color: var(--muted); text-decoration: none; }
+.case-files a:hover, .case-files a.is-active { color: var(--label-hi); }
 .case-pager {
   display: grid; gap: 12px;
   padding: 16px 18px 20px;
 }
 .case-pager a {
-  font-family: var(--pixel); font-size: 10px;
+  font-family: var(--pixel); font-size: 11px;
   line-height: 1.5; color: var(--label-hi);
   text-decoration: none;
 }

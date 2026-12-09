@@ -27,13 +27,14 @@
       </a>
 
       <nav class="nav" aria-label="Main navigation">
-        <a href="#about">ABOUT</a>
+        <a href="#about">FIELD NOTES</a>
         <a href="#work">PROJECTS</a>
-        <a href="#skills">SKILLS</a>
-        <a href="#contact">CONTACT</a>
+        <a href="#skills">MATERIA</a>
+        <a href="#contact">NAME ENTRY</a>
       </nav>
 
-      <div class="controls">
+      <button class="pixel-btn options-toggle" id="options-toggle" type="button" aria-expanded="false" aria-controls="site-controls">OPTIONS</button>
+      <div class="controls" id="site-controls">
         <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">
           SOUND: OFF
         </button>
@@ -44,6 +45,7 @@
           <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
           <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
         </div>
+          <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
       </div>
     </div>
   </header>
@@ -56,9 +58,9 @@
         <div class="win__bar"><span>PROFILE.DAT</span><span class="win__bar-meta">YANESA / 01</span></div>
         <div class="hero__grid">
           <div class="hero__copy">
-            <p class="status"><span class="dot dot--green" aria-hidden="true"></span> OPEN TO JOBS &amp; INTERNSHIPS</p>
             <h1 id="hero-title" class="display">I BUILD WEB APPS.<br>I MAKE GAMES.<br>I FIX COMPUTERS.</h1>
-            <p class="lede">Informatics Engineering graduate from Universitas Trunojoyo Madura, GPA 3.11/4.00. Since 2023 I have repaired over 100 PCs and laptops, built Vue.js interfaces, an iOS app, and games in Godot. I like the part that is hardest to explain: finding the root cause, then seeing it through to the fix.</p>
+            <p class="status"><span class="dot dot--green" aria-hidden="true"></span> OPEN TO JOBS &amp; INTERNSHIPS</p>
+            <p class="lede">Informatics Engineering graduate (GPA 3.11/4.00). Since 2023 I have repaired 100+ PCs and laptops, built Vue.js interfaces, an iOS app, and games in Godot. I find the cause before swapping parts, whether the fault is in hardware or a line of code.</p>
             <div class="actions">
               <a class="pixel-btn pixel-btn--primary" href="#work">VIEW PROJECTS</a>
               <a class="pixel-btn" href="#contact">CONTACT ME</a>
@@ -96,6 +98,7 @@
                 <dd><span class="gauge"><span class="gauge__fill gauge__fill--hp" style="--pct:50%"></span></span></dd>
               </div>
             </dl>
+            <p class="gauge-note">GAUGES SHOW RECORDED VALUES / NO TARGETS</p>
           </div>
         </div>
         <div class="win__foot"><span>CHOOSE A COMMAND BELOW</span><span class="blink" aria-hidden="true">▌</span></div>
@@ -111,7 +114,7 @@
         <div class="win__bar"><span>MESSAGE LOG</span><span class="win__bar-meta">YANESA // 01</span></div>
         <div class="dialog__body">
           <p class="speaker">YANESA</p>
-          <p class="dialog__text" id="typewriter">I graduated in Informatics Engineering from Universitas Trunojoyo Madura with a GPA of 3.11/4.00. Since 2023 I have run a computer repair service and fixed more than 100 PCs and laptops. I worked as an archiving assistant at BPJS Ketenagakerjaan Gresik, joined the Apple Foundation Program, and built web, iOS, and game projects. I am used to finding the root cause, from hardware to a line of code, and explaining it honestly.</p>
+          <p class="dialog__text" id="typewriter">I started by taking apart themes on a borrowed laptop. What stayed with me was the habit of finding the cause before changing parts: a bad capacitor, a misread API response, a state machine that never advances. I work across IT support, front-end, and games because the same question follows me — what actually broke? I explain the answer plainly, including when I am still learning.</p>
         </div>
         <div class="dialog__meta">
           <span>LOCATION: GRESIK, EAST JAVA</span>
@@ -132,8 +135,10 @@
             <span class="project__slot">SLOT 01</span>
             <span class="project__body">
               <span class="project__title">Beat 'Em Fold</span>
+              <span class="project__badge">RELEASED</span>
               <span class="project__desc">Beat 'em up meets a real-time deckbuilder. Every landed hit draws a card — build a poker hand without pausing, then cash it in for an attack.</span>
             </span>
+            <img class="project__thumb" src="assets/shots/beat-gameplay.png" alt="" loading="lazy">
             <span class="project__tags">
               <span>Godot 4</span>
               <span>GDScript</span>
@@ -148,8 +153,10 @@
             <span class="project__slot">SLOT 02</span>
             <span class="project__body">
               <span class="project__title">Slime Shooter</span>
+              <span class="project__badge">RELEASED</span>
               <span class="project__desc">Top-down survival shooter for desktop and mobile, playable publicly on itch.io.</span>
             </span>
+            <img class="project__thumb" src="assets/shots/slime-icon.png" alt="" loading="lazy">
             <span class="project__tags">
               <span>Godot 4</span>
               <span>GDScript</span>
@@ -164,8 +171,10 @@
             <span class="project__slot">SLOT 03</span>
             <span class="project__body">
               <span class="project__title">GranblueParty</span>
+              <span class="project__badge project__badge--contributor">CONTRIBUTOR</span>
               <span class="project__desc">Modified the Vue.js SSR frontend and API integration on an existing codebase, then handled the Vercel deployment.</span>
             </span>
+            <span class="project__thumb project__thumb--empty" aria-hidden="true">◆</span>
             <span class="project__tags">
               <span>Vue.js</span>
               <span>axios</span>
@@ -180,8 +189,10 @@
             <span class="project__slot">SLOT 04</span>
             <span class="project__body">
               <span class="project__title">BudgeThink</span>
+              <span class="project__badge project__badge--team">TEAM PROJECT</span>
               <span class="project__desc">An iOS budgeting app from the Apple Foundation Program: dashboard, report, and a 50/30/20 needs, wants, and savings split.</span>
             </span>
+            <img class="project__thumb" src="assets/shots/budgethink-preview.png" alt="" loading="lazy">
             <span class="project__tags">
               <span>SwiftUI</span>
               <span>SwiftData</span>
@@ -196,8 +207,10 @@
             <span class="project__slot">SLOT 05</span>
             <span class="project__body">
               <span class="project__title">ResQ: Disaster Crawler</span>
+              <span class="project__badge project__badge--progress">IN PROGRESS</span>
               <span class="project__desc">A grid-based first-person dungeon crawler about disaster mitigation. A prototype still in progress.</span>
             </span>
+            <span class="project__thumb project__thumb--empty" aria-hidden="true">◆</span>
             <span class="project__tags">
               <span>Godot 4.7</span>
               <span>GDScript</span>
@@ -212,8 +225,10 @@
             <span class="project__slot">SLOT 06</span>
             <span class="project__body">
               <span class="project__title">Hacktoberfest 2024</span>
+              <span class="project__badge project__badge--progress">OPEN SOURCE</span>
               <span class="project__desc">Four separate open-source contributions: web pages, language support, and game mechanics.</span>
             </span>
+            <span class="project__thumb project__thumb--empty" aria-hidden="true">◆</span>
             <span class="project__tags">
               <span>HTML/CSS/JS</span>
               <span>Java</span>
