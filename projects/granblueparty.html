@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranblueParty — Yanesa Ringga</title>
+  <meta name="description" content="Vue.js SSR interface work, API integration, and production deployment fixes on an existing open-source codebase.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <a class="skip-link" href="#case-main">Skip to case study</a>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Yanesa Ringga, back to portfolio">
+        <span class="brand__mark" aria-hidden="true">◆</span>
+        <span class="brand__name">YANESA.RN</span>
+        <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="is-current" href="../index.html#work">PROJECTS</a>
+        <a href="../index.html#about">ABOUT</a>
+        <a href="../index.html#skills">SKILLS</a>
+        <a href="../index.html#contact">CONTACT</a>
+      </nav>
+      <div class="controls">
+        <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+        <div class="swatches" role="group" aria-label="Window color">
+          <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="midnight" aria-label="Midnight window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="emerald" aria-label="Emerald window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page case-page" id="top">
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 03 <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+
+    <section class="win case-hero" aria-labelledby="case-title">
+      <div class="win__bar"><span>FILE 03 — GRANBLUEPARTY</span><span class="win__bar-meta">YANESA / 03</span></div>
+      <div class="case-hero__grid">
+        <div>
+          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> DEPLOYED — CONTRIBUTOR</p>
+          <h1 class="case-title" id="case-title">GranblueParty</h1>
+          <p class="case-tagline">An existing codebase with API, frontend, and parser parts — I worked on the Vue interface and the problems that appeared at deployment.</p>
+          <div class="case-tags">            <span>Vue.js</span>
+            <span>axios</span>
+            <span>Vercel</span>
+            <span>Contributor</span></div>
+          <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/GranblueParty" target="_blank" rel="noopener noreferrer">SOURCE CODE</a></div>
+        </div>
+        <figure class="case-cover">
+                    <div class="case-cover__placeholder" aria-hidden="true">
+            <span class="materia materia--cyan"></span>
+            <span class="placeholder-label">NO CAPTURE ON FILE</span>
+          </div>
+          <figcaption>No screenshot was published in the source records</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="case-layout">
+      <div class="case-main" id="case-main">
+        <section class="case-block">
+          <h2>OVERVIEW</h2>
+          <p>GranblueParty is an existing open-source web project whose codebase separates the API, frontend, and a parser. My work was on the Vue.js server-rendered interface and on the integration problems that surfaced when the site was deployed to Vercel.</p>
+        </section>
+        <section class="case-block">
+          <h2>CONTEXT</h2>
+          <p>The stack already in place included a Vue.js SSR frontend with Vue Router, Vuex, Tailwind CSS and Webpack, an Express API with JWT authentication and PostgreSQL, and a production host on Vercel. The task was not to design a new product but to keep this one working across its moving parts.</p>
+        </section>
+        <section class="case-block">
+          <h2>MY ROLE</h2>
+          <ul>
+            <li>Modified the Vue.js SSR interface and connected it to API data with axios.</li>
+            <li>Handled integration and display issues that appeared after deployment.</li>
+            <li>Adjusted CORS for the Vercel URL so the frontend could talk to the API.</li>
+            <li>Fixed Node 24 compatibility by replacing bcrypt with bcryptjs, and improved server error handling.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>RESULT</h2>
+          <p>The site remained deployed with a working data flow. This was maintenance and integration work on an existing product — I did not build GranblueParty from scratch, and I do not claim ownership of the upstream project.</p>
+        </section>
+        <section class="case-block">
+          <h2>STACK IN PLAY</h2>
+          <p>Vue.js, Vue Router, Vuex, Tailwind CSS, Webpack, axios, Node.js, Express, PostgreSQL, JWT, Passport, bcryptjs, Vercel, and Git/GitHub.</p>
+        </section>
+        <section class="case-block">
+          <h2>NOTES & LIMITS</h2>
+          <p>No performance numbers or traffic figures were recorded for this work. The source records describe the role as contributing, managing a separate codebase, and fixing deployment issues.</p>
+        </section>
+
+      </div>
+
+      <aside class="case-aside" aria-label="Project information">
+        <div class="win">
+          <div class="win__bar"><span>FILE INFO</span><span class="win__bar-meta">READ ONLY</span></div>
+          <dl class="facts">
+            <div><dt>SLOT</dt><dd>03</dd></div>
+            <div><dt>PERIOD</dt><dd>Jul 2026</dd></div>
+            <div><dt>MY ROLE</dt><dd>Contributor</dd></div>
+            <div><dt>STATUS</dt><dd>DEPLOYED — CONTRIBUTOR</dd></div>
+            <div><dt>PLATFORM</dt><dd>Web</dd></div>
+            <div><dt>STACK</dt><dd>Vue.js SSR, axios, Express, PostgreSQL, Vercel</dd></div>
+                        <div><dt>REPOSITORY</dt><dd><a href="https://github.com/NessaRNG/GranblueParty" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/GranblueParty</a></dd></div>
+          </dl>
+        </div>
+        <div class="win">
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 06</span></div>
+          <nav class="case-pager" aria-label="Other projects">
+            <a href="slime-shooter.html">← Slime Shooter</a>
+            <a href="budgethink.html">BudgeThink →</a>
+          </nav>
+        </div>
+      </aside>
+    </div>
+
+    <div class="case-back"><a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO ALL PROJECTS</a></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-mark">◆ SAVE COMPLETE</span>
+    <span>© <span id="year">2026</span> YANESA RINGGA NOVAL ANDRIANTO</span>
+    <span>BUILT WITH HTML, CSS &amp; A LITTLE MAKO</span>
+  </footer>
+
+  <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
+  <script src="../app.js"></script>
+</body>
+</html>

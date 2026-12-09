@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResQ: Disaster Crawler — Yanesa Ringga</title>
+  <meta name="description" content="An in-progress Godot 4.7 first-person grid dungeon crawler about real-world disaster mitigation.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <a class="skip-link" href="#case-main">Skip to case study</a>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Yanesa Ringga, back to portfolio">
+        <span class="brand__mark" aria-hidden="true">◆</span>
+        <span class="brand__name">YANESA.RN</span>
+        <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="is-current" href="../index.html#work">PROJECTS</a>
+        <a href="../index.html#about">ABOUT</a>
+        <a href="../index.html#skills">SKILLS</a>
+        <a href="../index.html#contact">CONTACT</a>
+      </nav>
+      <div class="controls">
+        <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+        <div class="swatches" role="group" aria-label="Window color">
+          <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="midnight" aria-label="Midnight window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="emerald" aria-label="Emerald window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page case-page" id="top">
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 05 <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+
+    <section class="win case-hero" aria-labelledby="case-title">
+      <div class="win__bar"><span>FILE 05 — RESQ DISASTER CRAWLER</span><span class="win__bar-meta">YANESA / 05</span></div>
+      <div class="case-hero__grid">
+        <div>
+          <p class="status"><span class="dot " aria-hidden="true"></span> IN PROGRESS — NOT RELEASED</p>
+          <h1 class="case-title" id="case-title">ResQ: Disaster Crawler</h1>
+          <p class="case-tagline">A first-person grid crawler where the encounters teach real disaster response procedures instead of invented combat rules.</p>
+          <div class="case-tags">            <span>Godot 4.7</span>
+            <span>GDScript</span>
+            <span>TDD</span>
+            <span>Prototype</span></div>
+          <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO PROJECTS</a></div>
+        </div>
+        <figure class="case-cover">
+                    <div class="case-cover__placeholder" aria-hidden="true">
+            <span class="materia materia--cyan"></span>
+            <span class="placeholder-label">NO CAPTURE ON FILE</span>
+          </div>
+          <figcaption>No published screenshot exists for this prototype yet</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="case-layout">
+      <div class="case-main" id="case-main">
+        <section class="case-block">
+          <h2>OVERVIEW</h2>
+          <p>ResQ is a first-person, grid-based dungeon crawler being built in Godot 4.7 with typed GDScript 2.0. It takes structural cues from early Persona and Etrian Odyssey style dungeons and pairs them with an educational theme: responding to disasters using real procedures.</p>
+        </section>
+        <section class="case-block">
+          <h2>SYSTEMS IN PROGRESS</h2>
+          <ul>
+            <li>Step-based movement with 90-degree turns, forward and backward steps, and strafing inside a procedurally generated 3D block dungeon.</li>
+            <li>A 2D automap that tracks orientation and visited tiles, with fog of war.</li>
+            <li>Resource management for oxygen, flashlight battery, health and stamina, and mitigation gear such as APAR powder or CO2, tourniquets, and N95 masks.</li>
+            <li>Turn-based encounters for fire classes A/B/C, earthquake structural collapse, gas leaks, and medical triage, resolved with procedures referenced from BNPB, SAR, and Red Cross standards.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>HOW I AM BUILDING IT</h2>
+          <p>The work follows a test-driven approach with a headless Godot test runner. Responsibilities are split into modular scripts: grid movement and map state, dungeon geometry, minimap rendering, disaster knowledge resources, a mitigation resolver state machine, and the HUD.</p>
+        </section>
+        <section class="case-block">
+          <h2>STATUS</h2>
+          <p>This is a prototype under active development. It has no public release, no store page, and no recorded player numbers. It is listed here as current work, not as a shipped product.</p>
+        </section>
+
+      </div>
+
+      <aside class="case-aside" aria-label="Project information">
+        <div class="win">
+          <div class="win__bar"><span>FILE INFO</span><span class="win__bar-meta">READ ONLY</span></div>
+          <dl class="facts">
+            <div><dt>SLOT</dt><dd>05</dd></div>
+            <div><dt>PERIOD</dt><dd>Nov 2026 — ongoing</dd></div>
+            <div><dt>MY ROLE</dt><dd>Solo developer</dd></div>
+            <div><dt>STATUS</dt><dd>IN PROGRESS — NOT RELEASED</dd></div>
+            <div><dt>PLATFORM</dt><dd>Desktop prototype</dd></div>
+            <div><dt>STACK</dt><dd>Godot 4.7.2, typed GDScript 2.0, headless tests</dd></div>
+            
+          </dl>
+        </div>
+        <div class="win">
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 06</span></div>
+          <nav class="case-pager" aria-label="Other projects">
+            <a href="budgethink.html">← BudgeThink</a>
+            <a href="hacktoberfest-2024.html">Hacktoberfest 2024 →</a>
+          </nav>
+        </div>
+      </aside>
+    </div>
+
+    <div class="case-back"><a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO ALL PROJECTS</a></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-mark">◆ SAVE COMPLETE</span>
+    <span>© <span id="year">2026</span> YANESA RINGGA NOVAL ANDRIANTO</span>
+    <span>BUILT WITH HTML, CSS &amp; A LITTLE MAKO</span>
+  </footer>
+
+  <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
+  <script src="../app.js"></script>
+</body>
+</html>

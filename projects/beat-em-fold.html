@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beat 'Em Fold — Yanesa Ringga</title>
+  <meta name="description" content="A solo-built beat 'em up and real-time deckbuilder in Godot 4, with desktop and web releases.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <a class="skip-link" href="#case-main">Skip to case study</a>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Yanesa Ringga, back to portfolio">
+        <span class="brand__mark" aria-hidden="true">◆</span>
+        <span class="brand__name">YANESA.RN</span>
+        <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="is-current" href="../index.html#work">PROJECTS</a>
+        <a href="../index.html#about">ABOUT</a>
+        <a href="../index.html#skills">SKILLS</a>
+        <a href="../index.html#contact">CONTACT</a>
+      </nav>
+      <div class="controls">
+        <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+        <div class="swatches" role="group" aria-label="Window color">
+          <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="midnight" aria-label="Midnight window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="emerald" aria-label="Emerald window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page case-page" id="top">
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 01 <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+
+    <section class="win case-hero" aria-labelledby="case-title">
+      <div class="win__bar"><span>FILE 01 — BEAT'EM FOLD</span><span class="win__bar-meta">YANESA / 01</span></div>
+      <div class="case-hero__grid">
+        <div>
+          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> RELEASED — DESKTOP & WEB</p>
+          <h1 class="case-title" id="case-title">Beat 'Em Fold</h1>
+          <p class="case-tagline">Every landed hit draws a card. Build a poker hand while the fight keeps moving, then cash it in for an attack.</p>
+          <div class="case-tags">            <span>Godot 4</span>
+            <span>GDScript</span>
+            <span>Game Design</span>
+            <span>Solo project</span></div>
+          <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/BeatEmFold/releases" target="_blank" rel="noopener noreferrer">DOWNLOAD BUILD</a>
+          <a class="pixel-btn" href="https://github.com/NessaRNG/BeatEmFold" target="_blank" rel="noopener noreferrer">SOURCE CODE</a></div>
+        </div>
+        <figure class="case-cover">
+                    <img src="../assets/shots/beat-gameplay.png" alt="Beat 'Em Fold gameplay with cards along the bottom of the screen" width="1280" height="720">
+          <figcaption>Gameplay capture from the project repository</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="case-layout">
+      <div class="case-main" id="case-main">
+        <section class="case-block">
+          <h2>OVERVIEW</h2>
+          <p>Beat 'Em Fold is an action deckbuilder that refuses to pause. I built it solo in Godot 4 with GDScript: a fast beat-'em-up where the player's hand fills up through aggression rather than waiting for a card draw phase.</p>
+          <p>The game ships as ready-to-run desktop builds for Linux and Windows, plus a web build, so nobody needs Godot installed to play it.</p>
+        </section>
+        <section class="case-block">
+          <h2>THE IDEA</h2>
+          <p>The core rule is "pukul = draw": every connected jab pulls one card. That means the player has to keep moving and hitting to assemble a hand, even when low on health. The design document calls this aggressive healing — the least safe moment is also the moment you most need cards.</p>
+        </section>
+        <section class="case-block">
+          <h2>HOW IT PLAYS</h2>
+          <ul>
+            <li><strong>Fight.</strong> A fixed three-hit jab combo; each hit adds one card, up to six in hand.</li>
+            <li><strong>Build.</strong> Hold Tab and press 1–6 to choose cards. Time keeps running and the player can still move.</li>
+            <li><strong>Cash in.</strong> Press E to turn two to five chosen cards into an attack shaped by the poker rank: Pair locks one target, Straight pierces a line, Flush and Full House hit in a full circle.</li>
+            <li><strong>Suits matter.</strong> Hearts heal, Spades boost damage, Clubs stun, and Diamonds grant a short shield.</li>
+            <li><strong>Shop.</strong> After each wave, add or remove cards from a 24-card run deck, then face the next encounter.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>SCOPE I BUILT</h2>
+          <ul>
+            <li>Endless run structure: Fight → Shop → Elite → Shop → Boss, with scaling and rotating seal bosses.</li>
+            <li>Three stages that rotate every five bosses: alley, rooftop, and club, each with its own enemy tier.</li>
+            <li>Enemy AI behaviours including strikers, dashers, double-hit fury, slammers, brutes, and chasing bosses.</li>
+            <li>Menus, pause and game-over screens, a seven-step guided tutorial, saved score and best score.</li>
+            <li>Feel work: hit-stop, screenshake, damage numbers, particles, hit sparks, and Kenney sound effects.</li>
+            <li>Design documentation in the repository and headless smoke tests for gameplay steps and balance.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>RESULT</h2>
+          <p>A playable release published on GitHub Releases for Linux, Windows, and browser, with SHA256 checksums. Pushing a <code>v*</code> tag triggers GitHub Actions to build and publish the next release automatically.</p>
+          <p>No download or player count was recorded, so the page does not claim one.</p>
+        </section>
+        <section class="case-block">
+          <h2>ASSETS & CREDITS</h2>
+          <p>Cards, interface audio, icons, and fonts are CC0 assets from Kenney. The hit spark comes from Chewbatrij's Beat 'Em Up pack and the night-city sky from fridaruiz, both under their respective open licenses. The enemy looks are generated procedurally by the project's own sprite code. I do not claim authorship of the source artwork.</p>
+        </section>
+        <section class="case-block">
+          <h2>GALLERY</h2>
+        <div class="case-gallery">
+            <figure><img src="../assets/shots/beat-gameplay.png" alt="Beat Em Fold combat with a hand of cards" loading="lazy" width="1280" height="720"><figcaption>Combat and hand UI</figcaption></figure>
+            <figure><img src="../assets/shots/beat-menu.png" alt="Main menu of Beat Em Fold" loading="lazy" width="1280" height="720"><figcaption>Main menu</figcaption></figure>
+            <figure><img src="../assets/shots/beat-shop.png" alt="Deck editing shop screen" loading="lazy" width="1280" height="720"><figcaption>Deck shop</figcaption></figure>
+            <figure><img src="../assets/shots/beat-boss.png" alt="Boss encounter in Beat Em Fold" loading="lazy" width="1280" height="720"><figcaption>Boss fight</figcaption></figure>
+        </div>
+
+        </section>
+        <section class="case-block">
+          <h2>NOTES & LIMITS</h2>
+          <p>This is a solo project, but its visual assets are third-party CC0 material and are credited above. No formal user testing or published analytics exist for the release.</p>
+        </section>
+
+      </div>
+
+      <aside class="case-aside" aria-label="Project information">
+        <div class="win">
+          <div class="win__bar"><span>FILE INFO</span><span class="win__bar-meta">READ ONLY</span></div>
+          <dl class="facts">
+            <div><dt>SLOT</dt><dd>01</dd></div>
+            <div><dt>PERIOD</dt><dd>Sep 2026</dd></div>
+            <div><dt>MY ROLE</dt><dd>Solo developer</dd></div>
+            <div><dt>STATUS</dt><dd>RELEASED — DESKTOP & WEB</dd></div>
+            <div><dt>PLATFORM</dt><dd>Linux, Windows, Web</dd></div>
+            <div><dt>STACK</dt><dd>Godot 4, GDScript, Git, GitHub Actions</dd></div>
+                        <div><dt>REPOSITORY</dt><dd><a href="https://github.com/NessaRNG/BeatEmFold" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/BeatEmFold</a></dd></div>
+            <div><dt>RELEASE</dt><dd><a href="https://github.com/NessaRNG/BeatEmFold/releases" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/BeatEmFold/releases</a></dd></div>
+          </dl>
+        </div>
+        <div class="win">
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 06</span></div>
+          <nav class="case-pager" aria-label="Other projects">
+            <a href="hacktoberfest-2024.html">← Hacktoberfest 2024</a>
+            <a href="slime-shooter.html">Slime Shooter →</a>
+          </nav>
+        </div>
+      </aside>
+    </div>
+
+    <div class="case-back"><a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO ALL PROJECTS</a></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-mark">◆ SAVE COMPLETE</span>
+    <span>© <span id="year">2026</span> YANESA RINGGA NOVAL ANDRIANTO</span>
+    <span>BUILT WITH HTML, CSS &amp; A LITTLE MAKO</span>
+  </footer>
+
+  <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
+  <script src="../app.js"></script>
+</body>
+</html>
