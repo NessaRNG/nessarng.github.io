@@ -34,6 +34,7 @@
       </nav>
 
       <button class="pixel-btn options-toggle" id="options-toggle" type="button" aria-expanded="false" aria-controls="site-controls">OPTIONS</button>
+      <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
       <div class="controls" id="site-controls">
         <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">
           SOUND: OFF
@@ -45,13 +46,12 @@
           <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
           <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
         </div>
-          <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
       </div>
     </div>
   </header>
 
   <main id="top" class="page">
-    <p class="system-line"><span class="dot" aria-hidden="true"></span> SYSTEM ONLINE <span class="sep">//</span> GRESIK, EAST JAVA <span class="sep">//</span> 2026 INFORMATICS ENGINEERING GRADUATE <span class="sep">//</span> OPEN TO JOBS &amp; INTERNSHIPS</p>
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> SYSTEM ONLINE <span class="sep">//</span> GRESIK, EAST JAVA</p>
 
     <section class="hero" aria-labelledby="hero-title">
       <div class="win hero__main">
@@ -114,7 +114,8 @@
         <div class="win__bar"><span>MESSAGE LOG</span><span class="win__bar-meta">YANESA // 01</span></div>
         <div class="dialog__body">
           <p class="speaker">YANESA</p>
-          <p class="dialog__text" id="typewriter">I started by taking apart themes on a borrowed laptop. What stayed with me was the habit of finding the cause before changing parts: a bad capacitor, a misread API response, a state machine that never advances. I work across IT support, front-end, and games because the same question follows me — what actually broke? I explain the answer plainly, including when I am still learning.</p>
+          <p class="dialog__text sr-only" id="typewriter-source">I started by taking apart themes on a borrowed laptop. What stayed with me was the habit of finding the cause before changing parts: a bad capacitor, a misread API response, a state machine that never advances. I work across IT support, front-end, and games because the same question follows me — what actually broke? I explain the answer plainly, including when I am still learning.</p>
+          <p class="dialog__text" id="typewriter" aria-hidden="true">I started by taking apart themes on a borrowed laptop. What stayed with me was the habit of finding the cause before changing parts: a bad capacitor, a misread API response, a state machine that never advances. I work across IT support, front-end, and games because the same question follows me — what actually broke? I explain the answer plainly, including when I am still learning.</p>
         </div>
         <div class="dialog__meta">
           <span>LOCATION: GRESIK, EAST JAVA</span>
@@ -248,14 +249,18 @@
       <div class="win skills">
         <div class="win__bar"><span>MATERIA SLOTS</span><span class="win__bar-meta">10 / 10</span></div>
         <ul class="skill-grid">
+          <li class="skill-group"><span class="skill-group__name">WEB</span></li>
           <li><span class="materia materia--cyan" aria-hidden="true"></span><span>Vue.js</span></li>
           <li><span class="materia materia--yellow" aria-hidden="true"></span><span>JavaScript</span></li>
           <li><span class="materia materia--cyan" aria-hidden="true"></span><span>HTML &amp; CSS</span></li>
+          <li class="skill-group"><span class="skill-group__name">GAMES &amp; MOBILE</span></li>
           <li><span class="materia materia--green" aria-hidden="true"></span><span>Godot &amp; GDScript</span></li>
           <li><span class="materia materia--blue" aria-hidden="true"></span><span>SwiftUI</span></li>
+          <li class="skill-group"><span class="skill-group__name">SYSTEMS</span></li>
           <li><span class="materia materia--purple" aria-hidden="true"></span><span>Node &amp; Express</span></li>
           <li><span class="materia materia--blue" aria-hidden="true"></span><span>PostgreSQL</span></li>
           <li><span class="materia materia--yellow" aria-hidden="true"></span><span>Linux &amp; Ubuntu</span></li>
+          <li class="skill-group"><span class="skill-group__name">SUPPORT &amp; TOOLS</span></li>
           <li><span class="materia materia--red" aria-hidden="true"></span><span>Networking &amp; IT Support</span></li>
           <li><span class="materia materia--pink" aria-hidden="true"></span><span>Git &amp; GitHub</span></li>
         </ul>
