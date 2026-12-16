@@ -246,7 +246,7 @@ button, input, textarea { font: inherit; }
 }
 .status {
   display: flex; align-items: center; gap: 10px;
-  margin: 0 0 18px;
+  margin: 16px 0 18px;
   font-family: var(--pixel); font-size: 12px;
   letter-spacing: .09em; color: var(--green);
   text-shadow: 2px 2px 0 #000;
