@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GranblueParty — Yanesa Ringga</title>
-  <meta name="description" content="Vue.js SSR interface work, API integration, and production deployment fixes on an existing open-source codebase.">
+  <meta name="description" content="Vue 2 SPA interface work, API integration, and production deployment fixes on an existing open-source codebase.">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="../assets/favicon.svg?v=5" type="image/svg+xml">
   <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
@@ -63,11 +63,8 @@
           <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/GranblueParty" target="_blank" rel="noopener noreferrer">SOURCE CODE</a></div>
         </div>
         <figure class="case-cover">
-                    <div class="case-cover__placeholder" aria-hidden="true">
-            <span class="materia materia--cyan"></span>
-            <span class="placeholder-label">NO CAPTURE ON FILE</span>
-          </div>
-          <figcaption>No screenshot was published in the source records</figcaption>
+                    <img src="../assets/shots/granblue-party.png" alt="GranblueParty local build showing the party builder interface" width="1440" height="900">
+          <figcaption>Local build of the fork — card art is placeholder without API data</figcaption>
         </figure>
       </div>
     </section>
@@ -76,19 +73,18 @@
       <div class="case-main" id="case-main">
         <section class="case-block">
           <h2>OVERVIEW</h2>
-          <p>GranblueParty is an existing open-source web project whose codebase separates the API, frontend, and a parser. My work was on the Vue.js server-rendered interface and on the integration problems that surfaced when the site was deployed to Vercel.</p>
+          <p>GranblueParty is an existing open-source web project whose codebase separates the API, frontend, and a parser. My work was on the Vue interface and on the integration problems that surfaced when the site was deployed to Vercel.</p>
         </section>
         <section class="case-block">
           <h2>CONTEXT</h2>
-          <p>The stack already in place included a Vue.js SSR frontend with Vue Router, Vuex, Tailwind CSS and Webpack, an Express API with JWT authentication and PostgreSQL, and a production host on Vercel. The task was not to design a new product but to keep this one working across its moving parts.</p>
+          <p>The current fork runs as a client-side Vue 2 SPA built with webpack 4, with Vue Router, Vuex, Tailwind CSS and axios. The API is Express with JWT authentication and PostgreSQL; the frontend is served as static files from Vercel with a history fallback. An older SSR server build exists in the repository but is no longer used. The task was not to design a new product but to keep this one working across its moving parts.</p>
         </section>
         <section class="case-block">
           <h2>MY ROLE</h2>
           <ul>
-            <li>Modified the Vue.js SSR interface and connected it to API data with axios.</li>
+            <li>Modified the Vue interface and connected it to API data with axios.</li>
             <li>Handled integration and display issues that appeared after deployment.</li>
-            <li>Adjusted CORS for the Vercel URL so the frontend could talk to the API.</li>
-            <li>Fixed Node 24 compatibility by replacing bcrypt with bcryptjs, and improved server error handling.</li>
+            <li>Fixed four production issues recorded in the repository history: CORS for Vercel URLs, Node 24 compatibility, a Vercel 500 error, and the Supabase pooler config template.</li>
           </ul>
         </section>
         <section class="case-block">
@@ -97,7 +93,23 @@
         </section>
         <section class="case-block">
           <h2>STACK IN PLAY</h2>
-          <p>Vue.js, Vue Router, Vuex, Tailwind CSS, Webpack, axios, Node.js, Express, PostgreSQL, JWT, Passport, bcryptjs, Vercel, and Git/GitHub.</p>
+          <p>Vue 2, Vue Router, Vuex, Tailwind CSS, webpack 4, axios, Node.js, Express, PostgreSQL, JWT, Passport, bcryptjs, Vercel, and Git/GitHub.</p>
+        </section>
+        <section class="case-block">
+          <h2>IMPLEMENTATION NOTES</h2>
+          <ul>
+            <li><strong>CORS for Vercel (<code>995b260</code>).</strong> Allowed Vercel preview and production URLs without a port, so the static SPA could call the API cross-origin.</li>
+            <li><strong>Node 24 compatibility (<code>ff0f812</code>).</strong> Replaced <code>bcrypt</code> with <code>bcryptjs</code> in the Passport provider so deployment no longer failed on native bindings.</li>
+            <li><strong>Production 500 (<code>8849586</code>).</strong> Disabled <code>fs.watch</code> on <code>db.version</code> in production, which was causing Vercel to return 500 errors.</li>
+            <li><strong>Database config (<code>359d4cc</code>).</strong> Updated the WikiParser config template with Supabase pooler settings.</li>
+            <li><strong>Build setup.</strong> The API URL is baked into the client bundle at build time from <code>VUE_APP_API_URL</code>; <code>vercel.json</code> rewrites deep links to <code>index.html</code> for vue-router.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>GALLERY</h2>
+          <div class="case-gallery case-gallery--wide">
+            <figure><img src="../assets/shots/granblue-party.png" alt="GranblueParty party builder running from the local static build" loading="lazy" width="1440" height="900"><figcaption>Party Builder from the local build</figcaption></figure>
+          </div>
         </section>
         <section class="case-block">
           <h2>NOTES & LIMITS</h2>
@@ -115,7 +127,7 @@
             <div><dt>MY ROLE</dt><dd>Contributor</dd></div>
             <div><dt>EVIDENCE</dt><dd>Public fork; upstream site linked</dd></div>
             <div><dt>PLATFORM</dt><dd>Web</dd></div>
-            <div><dt>DELIVERABLE</dt><dd>Vue SSR integration fixes</dd></div>
+            <div><dt>DELIVERABLE</dt><dd>Static SPA and API deployment fixes</dd></div>
                         <div><dt>REPOSITORY</dt><dd><a href="https://github.com/NessaRNG/GranblueParty" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/GranblueParty</a></dd></div>
           </dl>
         </div>
