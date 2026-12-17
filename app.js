@@ -158,7 +158,7 @@
         });
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
-    ['work', 'about', 'skills', 'contact'].forEach(function (id) {
+    ['work', 'experience', 'about', 'skills', 'contact'].forEach(function (id) {
       var section = document.getElementById(id);
       if (section) sectionObserver.observe(section);
     });
