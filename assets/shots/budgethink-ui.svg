@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">BudgeThink Dashboard and Report UI</title>
+  <desc id="desc">Two iOS screens reconstructed from the SwiftUI source: a budget dashboard with 50/30/20 allocation and a report screen with subtotals.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1130"/>
+      <stop offset="1" stop-color="#05060f"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f8fc"/>
+      <stop offset="1" stop-color="#eceff7"/>
+    </linearGradient>
+    <style>
+      .lbl { font-family: 'Helvetica Neue', Arial, sans-serif; fill: #1a1c2b; }
+      .mut { fill: #7b7f95; }
+      .ind { fill: #4f46e5; }
+      .grn { fill: #169c5a; }
+      .red { fill: #d13b3b; }
+      .org { fill: #dc8a16; }
+      .t12 { font-size: 12px; } .t13 { font-size: 13px; } .t14 { font-size: 14px; }
+      .t16 { font-size: 16px; } .t18 { font-size: 18px; } .t22 { font-size: 22px; }
+      .b { font-weight: bold; }
+      .line { stroke: #dcdfea; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="60" y="52" fill="#7cf4ff" font-family="monospace" font-size="13" letter-spacing="2">BUDGETHINK / UI PREVIEW</text>
+  <text x="1140" y="52" fill="#72748c" font-family="monospace" font-size="12" text-anchor="end">50 / 30 / 20</text>
+
+  <!-- Dashboard phone -->
+  <g transform="translate(170,70)">
+    <rect x="-8" y="-8" width="316" height="610" rx="34" fill="#0a0c1c" stroke="#eceef2" stroke-width="2"/>
+    <rect width="300" height="594" rx="28" fill="url(#screen)"/>
+    <rect x="112" y="9" width="76" height="16" rx="8" fill="#0a0c1c"/>
+    <text class="lbl t12 b" x="26" y="45">09:41</text>
+    <text class="lbl t18 b" x="150" y="76" text-anchor="middle">Dashboard</text>
+    <text class="lbl t12 ind" x="274" y="75" text-anchor="end">Mei 2025 ▾</text>
+
+    <!-- budget card -->
+    <rect x="16" y="92" width="268" height="184" rx="12" fill="#ffffff" stroke="#e1e4ee"/>
+    <text class="lbl t13" x="30" y="116">Budget:</text>
+    <circle cx="268" cy="111" r="11" fill="#4f46e5" opacity="0.12"/>
+    <text class="ind t12" x="268" y="115" text-anchor="middle">✎</text>
+    <text class="lbl t22 b" x="30" y="150">Rp2.900.000</text>
+    <text class="mut t12" x="30" y="168">/ Rp5.000.000</text>
+
+    <text class="mut t12" x="30" y="196">Needs (50%):</text>
+    <text class="mut t12" x="270" y="196" text-anchor="end">Rp1.000.000 / Rp2.500.000</text>
+    <rect x="30" y="203" width="240" height="7" rx="3" fill="#d7dae6"/>
+    <rect x="30" y="203" width="168" height="7" rx="3" fill="#169c5a"/>
+
+    <text class="mut t12" x="30" y="230">Wants (30%):</text>
+    <text class="mut t12" x="270" y="230" text-anchor="end">Rp900.000 / Rp1.500.000</text>
+    <rect x="30" y="237" width="240" height="7" rx="3" fill="#d7dae6"/>
+    <rect x="30" y="237" width="144" height="7" rx="3" fill="#169c5a"/>
+
+    <text class="grn t13 b" x="30" y="263">Savings (20%):</text>
+    <text class="grn t13 b" x="270" y="263" text-anchor="end">Rp1.000.000</text>
+
+    <!-- segmented -->
+    <rect x="16" y="292" width="268" height="30" rx="8" fill="#e6e8f0"/>
+    <rect x="18" y="294" width="132" height="26" rx="6" fill="#ffffff" stroke="#d3d6e2"/>
+    <text class="lbl t13 b" x="84" y="312" text-anchor="middle">Needs</text>
+    <text class="mut t13" x="216" y="312" text-anchor="middle">Wants</text>
+
+    <!-- add plan -->
+    <rect x="16" y="332" width="268" height="34" rx="8" fill="#4f46e5"/>
+    <text x="150" y="354" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">+ Add Plan (Needs)</text>
+
+    <!-- plan rows -->
+    <rect x="16" y="378" width="268" height="70" rx="10" fill="#ffffff" stroke="#e1e4ee"/>
+    <text class="lbl t14 b" x="30" y="402">Sewa Kost</text>
+    <text class="lbl t13" x="270" y="402" text-anchor="end">Rp1.200.000</text>
+    <text class="red t12 b" x="30" y="424">★ High Priority</text>
+
+    <rect x="16" y="456" width="268" height="70" rx="10" fill="#ffffff" stroke="#e1e4ee"/>
+    <text class="lbl t14 b" x="30" y="480">Makan</text>
+    <text class="lbl t13" x="270" y="480" text-anchor="end">Rp300.000</text>
+    <text class="org t12 b" x="30" y="502">★ Medium Priority</text>
+
+    <rect x="0" y="548" width="300" height="46" fill="#ffffff"/>
+    <line class="line" x1="0" y1="548" x2="300" y2="548"/>
+    <text class="ind t12 b" x="75" y="576" text-anchor="middle">⌂ Dashboard</text>
+    <text class="mut t12" x="225" y="576" text-anchor="middle">▤ Report</text>
+  </g>
+
+  <!-- Report phone -->
+  <g transform="translate(650,70)">
+    <rect x="-8" y="-8" width="316" height="610" rx="34" fill="#0a0c1c" stroke="#eceef2" stroke-width="2"/>
+    <rect width="300" height="594" rx="28" fill="url(#screen)"/>
+    <rect x="112" y="9" width="76" height="16" rx="8" fill="#0a0c1c"/>
+    <text class="lbl t12 b" x="26" y="45">09:41</text>
+    <text class="lbl t18 b" x="150" y="76" text-anchor="middle">Report</text>
+    <text class="lbl t12 ind" x="274" y="75" text-anchor="end">Mei 2025 ▾</text>
+
+    <text class="ind t14 b" x="24" y="112">Needs</text>
+    <text class="lbl t13" x="24" y="138">Sewa Kost</text><text class="lbl t13" x="276" y="138" text-anchor="end">Rp1.200.000</text>
+    <text class="lbl t13" x="24" y="162">Makan</text><text class="lbl t13" x="276" y="162" text-anchor="end">Rp300.000</text>
+    <text class="lbl t13 b" x="24" y="190">Subtotal:</text><text class="lbl t13 b" x="276" y="190" text-anchor="end">Rp1.500.000</text>
+    <line x1="24" y1="205" x2="276" y2="205" stroke="#4f46e5" stroke-width="2"/>
+
+    <text class="ind t14 b" x="24" y="235">Wants</text>
+    <text class="lbl t13" x="24" y="261">Kopi</text><text class="lbl t13" x="276" y="261" text-anchor="end">Rp150.000</text>
+    <text class="lbl t13" x="24" y="285">Streaming</text><text class="lbl t13" x="276" y="285" text-anchor="end">Rp50.000</text>
+    <text class="lbl t13" x="24" y="309">Snack</text><text class="lbl t13" x="276" y="309" text-anchor="end">Rp400.000</text>
+    <text class="lbl t13 b" x="24" y="337">Subtotal:</text><text class="lbl t13 b" x="276" y="337" text-anchor="end">Rp600.000</text>
+    <line x1="24" y1="352" x2="276" y2="352" stroke="#4f46e5" stroke-width="2"/>
+
+    <text class="lbl t14 b" x="24" y="392">Total Plan:</text><text class="lbl t14 b" x="276" y="392" text-anchor="end">Rp2.100.000</text>
+    <text class="lbl t14 b" x="24" y="428">Sisa Budget:</text><text class="grn t14 b" x="276" y="428" text-anchor="end">Rp2.900.000</text>
+
+    <rect x="0" y="548" width="300" height="46" fill="#ffffff"/>
+    <line class="line" x1="0" y1="548" x2="300" y2="548"/>
+    <text class="mut t12" x="75" y="576" text-anchor="middle">⌂ Dashboard</text>
+    <text class="ind t12 b" x="225" y="576" text-anchor="middle">▤ Report</text>
+  </g>
+
+  <text x="60" y="700" fill="#72748c" font-family="monospace" font-size="11">Mockup rebuilt from SwiftUI source — sample figures for illustration, not recorded app data.</text>
+</svg>

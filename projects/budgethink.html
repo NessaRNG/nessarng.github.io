@@ -63,8 +63,8 @@
           <div class="case-actions">          <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/budgethink" target="_blank" rel="noopener noreferrer">SOURCE CODE</a></div>
         </div>
         <figure class="case-cover">
-                    <img src="../assets/shots/budgethink-preview.png" alt="BudgeThink Dashboard and Report screens on iPhone" width="874" height="870">
-          <figcaption>Dashboard and Report preview reconstructed from the SwiftUI code</figcaption>
+                    <img src="../assets/shots/budgethink-ui.svg" alt="BudgeThink Dashboard and Report screens" width="1200" height="720">
+          <figcaption>Rebuilt from SwiftUI source</figcaption>
         </figure>
       </div>
     </section>
@@ -98,9 +98,20 @@
         <section class="case-block">
           <h2>GALLERY</h2>
         <div class="case-gallery case-gallery--single">
-            <figure><img src="../assets/shots/budgethink-preview.png" alt="BudgeThink Dashboard and Report screens" loading="lazy" width="874" height="870"><figcaption>Dashboard & Report</figcaption></figure>
+            <figure><img src="../assets/shots/budgethink-ui.svg" alt="BudgeThink Dashboard and Report screens" loading="lazy" width="1200" height="720"><figcaption>Dashboard &amp; Report mockup</figcaption></figure>
         </div>
 
+        </section>
+        <section class="case-block">
+          <h2>IMPLEMENTATION NOTES</h2>
+          <ul>
+            <li><strong>Data model.</strong> <code>Plan</code> and <code>Budget</code> are SwiftData <code>@Model</code> types with unique UUID ids. Plans carry item name, price, priority, category and a <code>bulanTahun</code> month key; enums <code>Prioritas</code> (High / Medium / Low) and <code>KategoriPlan</code> (Needs / Wants) are <code>CaseIterable</code> and <code>Codable</code>.</li>
+            <li><strong>Allocation.</strong> The dashboard derives Needs 50%, Wants 30% and Savings 20% from the selected month's budget, then subtracts plan totals to show remaining amounts.</li>
+            <li><strong>Guards.</strong> Adding a plan is disabled once its category allocation is spent, and the add form rejects an empty item, invalid price, or a price above the remaining allocation.</li>
+            <li><strong>Progress state.</strong> Bars change colour from green to orange to red as the remaining share falls below 50% and 25%.</li>
+            <li><strong>Shared state.</strong> <code>AppState</code> holds the selected date and formats the Indonesian month-year key; both Dashboard and Report filter by the same key, and a wheel picker changes it from either tab.</li>
+            <li><strong>Report.</strong> Plans are grouped by category with separate subtotals, a total plan figure, and a remaining-budget value that turns red when negative.</li>
+          </ul>
         </section>
         <section class="case-block">
           <h2>NOTES & LIMITS</h2>

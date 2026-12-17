@@ -37,7 +37,6 @@
 .case-cover { margin: 0; align-self: start; }
 .case-cover img {
   display: block; width: 100%; height: auto;
-  image-rendering: pixelated;
   border: 2px solid var(--bevel-mid);
   box-shadow: 0 0 0 2px var(--bevel-outer), 0 8px 20px rgba(0,0,0,.6);
 }
@@ -104,7 +103,6 @@
 .case-gallery figure { margin: 0; }
 .case-gallery img {
   display: block; width: 100%; max-width: 100%; height: auto;
-  image-rendering: pixelated;
   border: 2px solid var(--bevel-mid);
   box-shadow: 0 0 0 2px var(--bevel-outer), 0 6px 16px rgba(0,0,0,.55);
 }
@@ -168,3 +166,6 @@
   .case-block h2 { font-size: 2rem; }
   .case-back { margin: 8px 0 0; }
 }
+
+/* Pixel-art game captures only; vector/SVG mockups stay smooth. */
+.case-cover img[src$=".png"], .case-gallery img[src$=".png"] { image-rendering: pixelated; }
