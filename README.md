@@ -38,7 +38,7 @@ Every fact on the page comes from existing files, not invention:
 - Education and experience: `profile/education.md`, `profile/experience.md`
 - Project details: `info/PROJECT/{beatemfold,slime-shooter,granblueparty,budgethink,hacktoberfest-2024}.md`
 - ResQ prototype: `/mnt/watsson/GamesProject/DoomScrolling/docs/superpowers/specs/` (marked as not publicly released)
-- Screenshots: `/mnt/watsson/CV/sumber/portofolio-assets/` and `/mnt/watsson/GamesProject/BeatEmFold/docs/shots/`
+- Screenshots: `/mnt/watsson/CV/sumber/portofolio-assets/` `/mnt/watsson/GamesProject/BeatEmFold/docs/shots/`, and `/mnt/watsson/Skripsi/Skripsi_Latex/gambar/` for Slime Shooter gameplay
 - Supporting documents and CV variants: `/mnt/watsson/CV/dokumen/`, `/mnt/watsson/CV/sumber/`
 
 Claim limits respected on the page: no formal UI/UX, Figma, automated testing,
