@@ -6,13 +6,13 @@
   <title>Yanesa Ringga Noval Andrianto — Web, Games & IT Support</title>
   <meta name="description" content="Portfolio of Yanesa Ringga: Vue.js web development, Godot games, iOS apps, and IT support experience. Based in Gresik, Indonesia.">
   <meta name="theme-color" content="#000000">
-  <link rel="icon" href="assets/favicon.svg?v=15" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=16" type="image/svg+xml">
   <link rel="preload" as="font" href="assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yanesa Ringga — Web, Games & IT Support">
   <meta property="og:description" content="Vue.js, Godot, and SwiftUI projects, plus experience repairing 100+ PCs and laptops.">
-  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to about</a>
@@ -278,22 +278,22 @@
         <div class="win__bar"><span>EXPERIENCE.LOG</span><span class="win__bar-meta">02 / 02</span></div>
         <div class="experience__list">
           <article class="experience__row">
-            <span class="experience__num">01</span>
+            <div class="experience__meta"><span class="experience__num">01</span><span class="experience__period">OCT 2024</span></div>
             <div class="experience__body">
               <h3>Hacktoberfest 2024</h3>
               <p>Four merged contributions: a landing page, a review page, Java and GDScript language support, and shooting mechanics with camera follow in a Godot game.</p>
               <p class="experience__tags"><span>HTML/CSS/JS</span><span>Java</span><span>GDScript</span></p>
             </div>
-            <a class="text-link" href="projects/hacktoberfest-2024.html">VIEW CONTRIBUTIONS</a>
+            <a class="pixel-btn" href="projects/hacktoberfest-2024.html">VIEW CONTRIBUTIONS</a>
           </article>
           <article class="experience__row">
-            <span class="experience__num">02</span>
+            <div class="experience__meta"><span class="experience__num">02</span><span class="experience__period">APR – MAY 2025</span></div>
             <div class="experience__body">
               <h3>Apple Foundation Program @ UC</h3>
               <p>One-month program, 28 April – 23 May 2025. Worked in a team of four to five on BudgeThink in SwiftUI and SwiftData, then presented the prototype. Earned the Apple Foundation Certificate.</p>
               <p class="experience__tags"><span>SwiftUI</span><span>SwiftData</span><span>Team project</span></p>
             </div>
-            <a class="text-link" href="projects/budgethink.html">SEE BUDGETHINK</a>
+            <a class="pixel-btn" href="projects/budgethink.html">SEE BUDGETHINK</a>
           </article>
         </div>
       </div>
@@ -348,7 +348,8 @@
       </div>
       <div class="win form-window">
         <div class="win__bar"><span>NEW MESSAGE</span><span class="win__bar-meta">READY</span></div>
-        <form id="contact-form" class="contact-form">
+        <div class="form-window__grid">
+<form id="contact-form" class="contact-form">
           <div class="field-row">
             <div class="field">
               <label for="cf-name">YOUR NAME</label>
@@ -371,13 +372,14 @@
             <span id="form-status" class="form-status" role="status" aria-live="polite"></span>
           </div>
         </form>
-        <div class="contact-links">
-          <span>OR REACH ME DIRECTLY</span>
-          <a class="text-link" href="mailto:ringganovalll@gmail.com">ringganovalll@gmail.com</a>
-          <a class="text-link" href="https://github.com/NessaRNG" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="text-link" href="https://watsson69.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
-        </div>
-      </div>
+          <aside class="contact-channels">
+            <p class="contact-channels__head">◆ DIRECT CHANNELS</p>
+            <a class="channel" href="mailto:ringganovalll@gmail.com"><span>EMAIL</span><b>ringganovalll@gmail.com</b></a>
+            <a class="channel" href="https://github.com/NessaRNG" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><b>NessaRNG</b></a>
+            <a class="channel" href="https://watsson69.itch.io/" target="_blank" rel="noopener noreferrer"><span>ITCH.IO</span><b>watsson69</b></a>
+            <p class="contact-channels__note">SEND opens your email app with the message filled in.</p>
+          </aside>
+        </div>      </div>
     </section>
   </main>
 
@@ -388,6 +390,6 @@
   </footer>
 
   <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
-  <script src="app.js?v=15"></script>
+  <script src="app.js?v=16"></script>
 </body>
 </html>

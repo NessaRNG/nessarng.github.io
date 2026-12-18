@@ -714,3 +714,62 @@ button, input, textarea { font: inherit; }
 .project--compact .project__summary { grid-template-columns: 100px minmax(0, 1fr) 200px 100px; }
 .project--compact .project__slot { font-size: 10px; white-space: nowrap; }
 @media (max-width: 900px) { .project--compact .project__summary { grid-template-columns: 100px minmax(0, 1fr) 100px; } }
+
+/* System menu: active command reads as a filled slot */
+.nav { padding: 2px 6px; gap: 6px; box-shadow: inset 0 0 0 1px var(--bevel-inner); }
+.nav a.is-current { background: rgba(56, 200, 232, .12); }
+@media (max-width: 640px) { .nav a.is-current { background: rgba(56, 200, 232, .22); } }
+
+/* Experience log: metadata column, body, command */
+.experience__row { grid-template-columns: 120px minmax(0, 1fr) auto; align-items: center; }
+.experience__meta { display: grid; gap: 8px; }
+.experience__period { font-family: var(--pixel); font-size: 11px; color: var(--dim); }
+.experience__row .pixel-btn { white-space: nowrap; }
+@media (max-width: 900px) {
+  .experience__row { grid-template-columns: 1fr; align-items: start; }
+  .experience__meta { display: flex; gap: 14px; align-items: center; }
+}
+
+/* Materia: ruled columns instead of nested cards */
+.skill-groups { padding: 26px; }
+.skill-group { box-shadow: none; background: none; padding: 0 22px; border-right: 2px solid var(--bevel-inner); }
+.skill-group:first-child { padding-left: 0; }
+.skill-group:last-child { padding-right: 0; border-right: 0; }
+.skill-group h3 { margin-bottom: 16px; }
+.skill-group ul { gap: 14px; }
+@media (max-width: 640px) {
+  .skill-group { border-right: 0; border-bottom: 2px solid var(--bevel-inner); padding: 0 0 14px; }
+  .skill-group:last-child { border-bottom: 0; }
+}
+
+/* Name entry: form on the left, direct channels on the right */
+.form-window__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, .8fr); }
+.form-window__grid .contact-form { max-width: none; margin: 0; padding: 28px 30px; }
+.field input, .field textarea {
+  background: transparent; border: 0; border-bottom: 2px solid var(--label);
+  box-shadow: none; border-radius: 0; padding: 10px 2px; color: var(--ink);
+}
+.field textarea { min-height: 150px; }
+.contact-channels {
+  border-left: 2px solid var(--bevel-inner); padding: 28px 26px;
+  display: grid; align-content: start; gap: 10px;
+}
+.contact-channels__head {
+  margin: 0 0 8px; font-family: var(--pixel); font-size: 12px;
+  letter-spacing: .06em; color: var(--label);
+}
+.channel {
+  display: grid; gap: 5px; padding: 12px 0;
+  border-bottom: 2px solid var(--bevel-inner); text-decoration: none;
+}
+.channel span { font-family: var(--pixel); font-size: 11px; letter-spacing: .06em; color: var(--label); }
+.channel b { font-size: 14px; font-weight: 400; color: var(--ink); overflow-wrap: anywhere; }
+.contact-channels__note { margin: 8px 0 0; font-size: 13px; color: var(--dim); max-width: 34ch; }
+@media (max-width: 900px) {
+  .form-window__grid { grid-template-columns: 1fr; }
+  .contact-channels { border-left: 0; border-top: 2px solid var(--bevel-inner); }
+}
+
+/* Opaque sticky header, no bleed-through while scrolling */
+.site-header { background: #000; }
+.experience__period { white-space: nowrap; }
