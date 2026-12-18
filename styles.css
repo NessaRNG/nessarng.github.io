@@ -597,8 +597,13 @@ button, input, textarea { font: inherit; }
 .signal-log {
   flex: 1; padding: 26px 28px 20px;
   border-left: 2px solid var(--bevel-inner);
-  display: grid; align-content: center; gap: 16px;
+  display: grid; align-content: start; gap: 14px;
 }
+.signal-log__head {
+  margin: 0 0 4px; font-family: var(--pixel); font-size: 12px;
+  letter-spacing: .06em; color: var(--label);
+}
+.signal-log__head .signal-log__glyph { font-size: 14px; margin-right: 6px; }
 .signal-log div { display: grid; gap: 5px; }
 .signal-log dt { font-family: var(--pixel); font-size: 12px; color: var(--label); letter-spacing: .05em; }
 .signal-log dd { margin: 0; font-size: 14px; color: var(--ink); }
@@ -640,6 +645,7 @@ button, input, textarea { font: inherit; }
 .project--featured .project__title { font-size: 40px; }
 .project--featured .project__thumb { max-width: 420px; }
 .project__outcome { font-family: var(--pixel); font-size: 12px; color: var(--label); }
+.archive-label { margin: 26px 12px -8px; font-family: var(--pixel); font-size: 12px; letter-spacing: .06em; color: var(--dim); }
 .project--compact .project__summary { padding: 14px 20px; }
 .project--compact .project__thumb { max-width: 200px; }
 @media (max-width: 900px) {
