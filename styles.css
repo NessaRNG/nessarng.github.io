@@ -672,3 +672,45 @@ button, input, textarea { font: inherit; }
   .project--featured .project__title { font-size: 30px; }
   .project--featured .project__summary { grid-template-columns: 1fr; grid-template-areas: "slot" "body" "tags" "thumb" "open"; }
 }
+
+/* FF7 save-slot treatment for the two featured projects */
+.featured-saves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.project--featured .project__summary {
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "slot badge"
+    "thumb thumb"
+    "body body"
+    "tags tags"
+    "open open";
+  gap: 12px; padding: 20px; align-items: start;
+}
+.project--featured .project__slot { grid-area: slot; }
+.project--featured .project__badge { grid-area: badge; justify-self: end; }
+.project--featured .project__thumb { grid-area: thumb; width: 100%; max-width: none; }
+.project--featured .project__body { grid-area: body; }
+.project--featured .project__title { font-size: 34px; }
+.project--featured .project__tags { grid-area: tags; }
+.project--featured .project__open { grid-area: open; text-align: left; }
+.project--compact .project__summary {
+  grid-template-columns: 80px minmax(0, 1fr) 200px 100px;
+  grid-template-areas:
+    "slot badge thumb open"
+    "body body thumb open"
+    "tags tags thumb open";
+}
+.project--compact .project__slot { grid-area: slot; }
+.project--compact .project__badge { grid-area: badge; justify-self: start; }
+@media (max-width: 900px) {
+  .featured-saves { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .project--compact .project__summary {
+    grid-template-columns: 1fr;
+    grid-template-areas: "slot badge" "body body" "tags tags" "thumb thumb" "open open";
+  }
+  .project--compact .project__badge { justify-self: start; }
+}
+.project--compact .project__summary { grid-template-columns: 100px minmax(0, 1fr) 200px 100px; }
+.project--compact .project__slot { font-size: 10px; white-space: nowrap; }
+@media (max-width: 900px) { .project--compact .project__summary { grid-template-columns: 100px minmax(0, 1fr) 100px; } }
