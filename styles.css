@@ -265,6 +265,7 @@ button, input, textarea { font: inherit; }
 .actions { display: flex; gap: 24px; flex-wrap: wrap; }
 
 .save-panel {
+  justify-content: space-between;
   border-left: 2px solid var(--bevel-inner);
   padding-left: 26px;
   display: flex; flex-direction: column; align-items: flex-start;
@@ -399,7 +400,7 @@ button, input, textarea { font: inherit; }
 .gauge-note { margin: 10px 0 0; font-family: var(--pixel); font-size: 12px; color: var(--dim); }
 
 /* ---------- Dialog ---------- */
-.dialog__body { padding: 26px 28px 20px; }
+.dialog__body { max-width: 70ch; } padding: 26px 28px 20px; }
 .speaker {
   margin: 0 0 12px;
   font-family: var(--num); font-size: 12px;
@@ -414,7 +415,7 @@ button, input, textarea { font: inherit; }
   content: "▌"; color: var(--label);
   animation: blink 1s steps(1) infinite;
 }
-.dialog__meta {
+.dialog__meta { max-width: 70ch; }
   display: flex; gap: 30px; flex-wrap: wrap;
   padding: 14px 28px 20px;
   border-top: 2px solid var(--bevel-inner);
@@ -459,7 +460,9 @@ button, input, textarea { font: inherit; }
 
 /* ---------- Form ---------- */
 .form-window { padding-bottom: 18px; }
-.contact-form { padding: 26px 28px 10px; display: grid; gap: 22px; }
+.contact-form { padding: 26px 28px 10px; display: grid; gap: 22px; max-width: 680px; margin-inline: auto; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.field-error { font-family: var(--pixel); font-size: 12px; color: var(--red); min-height: 14px; }
 .field { display: grid; gap: 10px; }
 .field label {
   font-family: var(--pixel); font-size: 12px;
@@ -524,11 +527,12 @@ button, input, textarea { font: inherit; }
   .section__title::after { box-shadow: 68px 0 0 var(--bevel-mid); }
   .project__summary {
     grid-template-columns: 1fr auto;
-    grid-template-areas: "slot open" "body body" "tags tags" "thumb thumb";
+    grid-template-areas: "slot" "body" "tags" "thumb" "open";
     gap: 10px 12px; padding: 18px;
   }
-  .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 20px 16px 24px; gap: 12px; }
+  .skill-groups { grid-template-columns: minmax(0, 1fr); padding: 20px 16px 24px; gap: 12px; }
   .dialog__body, .contact-form { padding-left: 18px; padding-right: 18px; }
+  .field-row { grid-template-columns: 1fr; }
   .dialog__meta, .contact-links { margin-left: 18px; margin-right: 18px; padding-left: 0; padding-right: 0; }
   .site-footer { padding: 24px 20px 36px; }
 }
@@ -542,7 +546,7 @@ button, input, textarea { font: inherit; }
   .crt, .site-header, .skip-link, .controls { display: none !important; }
   body { background: #fff; color: #000; }
   .win { box-shadow: none; border: 2px solid #000; background: #fff !important; }
-  .win__bar, .dialog__meta { color: #000 !important; background: #fff !important; }
+  .win__bar, .dialog__meta { max-width: 70ch; } color: #000 !important; background: #fff !important; }
   .dialog__text, .section__title, .project__title { color: #000 !important; text-shadow: none; }
   .dialog__text.is-typing::after { content: ""; }
 }
@@ -587,4 +591,62 @@ button, input, textarea { font: inherit; }
 }
 @media (max-width: 640px) {
   .experience__row { grid-template-columns: 1fr; gap: 12px; padding: 20px 16px; }
+}
+
+/* F6: signal log fills the dialog's right half */
+.signal-log {
+  flex: 1; padding: 26px 28px 20px;
+  border-left: 2px solid var(--bevel-inner);
+  display: grid; align-content: center; gap: 16px;
+}
+.signal-log div { display: grid; gap: 5px; }
+.signal-log dt { font-family: var(--pixel); font-size: 12px; color: var(--label); letter-spacing: .05em; }
+.signal-log dd { margin: 0; font-size: 14px; color: var(--ink); }
+.signal-log__glyph { font-size: 34px; color: var(--label); }
+.dialog__grid { display: flex; align-items: stretch; }
+.dialog__grid > div:first-child { flex: 1; min-width: 0; }
+@media (max-width: 900px) { .dialog__grid { flex-direction: column; } .dialog__body, .dialog__meta { max-width: none; } .signal-log { border-left: 0; border-top: 2px solid var(--bevel-inner); } }
+
+@media (max-width: 640px) {
+  .system-line { white-space: nowrap; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .case-page .system-line .case-crumb-extra { display: none; }
+}
+@media (min-width: 641px) { .case-page .system-line .case-crumb-extra { display: inline; } }
+
+@media (max-width: 640px) {
+  .site-header { background: #000; border-bottom-color: var(--bevel-inner); }
+  .theme-readout { display: none; }
+  .header-inner { gap: 10px; }
+  .nav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
+    width: auto; margin: 0; padding: 6px 4px;
+    background: #000; border-top: 2px solid var(--bevel-inner);
+    display: flex; flex-wrap: nowrap; justify-content: space-around;
+  }
+  .nav a { flex: 1; text-align: center; font-size: 9px; letter-spacing: 0; white-space: nowrap; padding: 8px 1px; border-bottom: 0; }
+  body { padding-bottom: 58px; }
+  .site-footer { padding-bottom: 60px; }
+}
+
+.case-files summary {
+  font-family: var(--pixel); font-size: 12px; color: var(--label);
+  letter-spacing: .05em; cursor: pointer; padding: 4px 0;
+}
+.case-files[open] summary { margin-bottom: 12px; }
+.case-files { display: block !important; }
+.case-files .case-files__list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+
+.project--featured .project__summary { grid-template-columns: 90px minmax(0, 1fr) 420px 110px; padding: 28px 24px; }
+.project--featured .project__title { font-size: 40px; }
+.project--featured .project__thumb { max-width: 420px; }
+.project__outcome { font-family: var(--pixel); font-size: 12px; color: var(--label); }
+.project--compact .project__summary { padding: 14px 20px; }
+.project--compact .project__thumb { max-width: 200px; }
+@media (max-width: 900px) {
+  .project--featured .project__summary { grid-template-columns: 80px minmax(0, 1fr) 100px; }
+  .project--compact .project__summary { grid-template-columns: 80px minmax(0, 1fr) 100px; }
+}
+@media (max-width: 640px) {
+  .project--featured .project__title { font-size: 30px; }
+  .project--featured .project__summary { grid-template-columns: 1fr; grid-template-areas: "slot" "body" "tags" "thumb" "open"; }
 }

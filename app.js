@@ -168,17 +168,21 @@
   var form = document.getElementById('contact-form');
   var status = document.getElementById('form-status');
   if (form) {
+    form.noValidate = true;
     var inputs = Array.prototype.slice.call(form.querySelectorAll('input, textarea'));
     inputs.forEach(function (input) {
+      var errorEl = document.getElementById('err-' + input.id.replace('cf-', ''));
       input.addEventListener('input', function () {
         input.removeAttribute('aria-invalid');
+        if (errorEl) errorEl.textContent = '';
         if (status) status.textContent = '';
       });
       input.addEventListener('invalid', function () {
-        input.setAttribute('aria-invalid', 'true');
-        if (status) status.textContent = input.id === 'cf-email'
-          ? 'ENTER A VALID EMAIL ADDRESS.'
+        var message = input.id === 'cf-email' ? 'ENTER A VALID EMAIL ADDRESS.'
           : input.id === 'cf-name' ? 'ENTER YOUR NAME.' : 'WRITE A MESSAGE.';
+        input.setAttribute('aria-invalid', 'true');
+        if (errorEl) errorEl.textContent = message;
+        if (status) status.textContent = message;
       });
     });
 
@@ -194,6 +198,8 @@
 
       function reject(input, text) {
         input.setAttribute('aria-invalid', 'true');
+        var errorEl = document.getElementById('err-' + input.id.replace('cf-', ''));
+        if (errorEl) errorEl.textContent = text;
         if (status) status.textContent = text;
         if (!firstInvalid) firstInvalid = input;
       }

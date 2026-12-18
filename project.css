@@ -10,7 +10,7 @@
 .case-hero { margin-top: 14px; }
 .case-hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(220px, .65fr);
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, .8fr);
   gap: 30px;
   padding: 30px;
 }
@@ -170,3 +170,9 @@
 
 /* Pixel-art game captures only; vector/SVG mockups stay smooth. */
 .case-cover img[src$=".png"], .case-gallery img[src$=".png"] { image-rendering: pixelated; }
+
+/* Sticky fact rail and mobile facts-first order */
+.case-page .case-aside { position: sticky; top: 96px; align-self: start; max-height: calc(100vh - 110px); overflow: auto; }
+@media (max-width: 900px) {
+  .case-page .case-aside { position: static; max-height: none; overflow: visible; order: -1; }
+}

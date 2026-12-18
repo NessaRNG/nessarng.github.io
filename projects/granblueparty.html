@@ -6,11 +6,11 @@
   <title>GranblueParty — Yanesa Ringga</title>
   <meta name="description" content="Vue 2 SPA interface work, API integration, and production deployment fixes on an existing open-source codebase.">
   <meta name="theme-color" content="#000000">
-  <link rel="icon" href="../assets/favicon.svg?v=9" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon.svg?v=10" type="image/svg+xml">
   <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <link rel="stylesheet" href="../project.css?v=9">
+  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../project.css?v=10">
 </head>
 <body>
   <a class="skip-link" href="#case-main">Skip to case study</a>
@@ -46,7 +46,7 @@
   </header>
 
   <main class="page case-page" id="top">
-    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 03 <span class="sep">//</span> GranblueParty <span class="sep">//</span> <a href="#top">TOP</a> <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 03 <span class="sep">//</span> GranblueParty <span class="sep">//</span> <span class="case-crumb-extra"><a href="#top">TOP</a> <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></span></p>
 
     <section class="win case-hero" aria-labelledby="case-title">
       <div class="win__bar"><span>FILE 03 — GRANBLUEPARTY</span><span class="win__bar-meta">YANESA / 03</span>
@@ -106,12 +106,7 @@
             <li><strong>Build setup.</strong> The API URL is baked into the client bundle at build time from <code>VUE_APP_API_URL</code>; <code>vercel.json</code> rewrites deep links to <code>index.html</code> for vue-router.</li>
           </ul>
         </section>
-        <section class="case-block">
-          <h2>GALLERY</h2>
-          <div class="case-gallery case-gallery--wide">
-            <figure><img src="../assets/shots/granblue-party.png" alt="GranblueParty party builder running from the local static build" loading="lazy" width="1440" height="900"><figcaption>Party Builder from the local build</figcaption></figure>
-          </div>
-        </section>
+
         <section class="case-block">
           <h2>NOTES & LIMITS</h2>
           <p>No performance numbers or traffic figures were recorded for this work. The source records describe the role as contributing, managing a separate codebase, and fixing deployment issues.</p>
@@ -133,11 +128,13 @@
           </dl>
         </div>
         <div class="win">
-          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 06</span></div>
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">ARCHIVE INDEX</span></div>
           <nav class="case-pager" aria-label="Other projects">
             <a href="slime-shooter.html">← Slime Shooter</a>
             <a href="budgethink.html">BudgeThink →</a>
-            <div class="case-files">
+            <details class="case-files">
+            <summary>ALL FILES (07)</summary>
+            <div class="case-files__list">
             <a href="beat-em-fold.html">01 Beat 'Em Fold</a>
             <a href="slime-shooter.html">02 Slime Shooter</a>
             <a href="granblueparty.html" class="is-active">03 GranblueParty</a>
@@ -145,7 +142,9 @@
             <a href="bic-shrink.html">05 Bic-Shrink</a>
             <a href="discord-quest-automation.html">06 Discord Quest Automation</a>
             <a href="resq-disaster-crawler.html">07 ResQ: Disaster Crawler</a>
+            
             </div>
+          </details>
           </nav>
         </div>
       </aside>
@@ -161,6 +160,6 @@
   </footer>
 
   <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
-  <script src="../app.js?v=9"></script>
+  <script src="../app.js?v=10"></script>
 </body>
 </html>
