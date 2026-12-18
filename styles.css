@@ -400,27 +400,62 @@ button, input, textarea { font: inherit; }
 .gauge-note { margin: 10px 0 0; font-family: var(--pixel); font-size: 12px; color: var(--dim); }
 
 /* ---------- Dialog ---------- */
-.dialog__body { max-width: 70ch; } padding: 26px 28px 20px; }
+.dialog__scene { display: grid; grid-template-columns: 250px minmax(0, 1fr); }
+.dialog__identity {
+  padding: 28px 24px;
+  border-right: 2px solid var(--bevel-inner);
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+}
+.dialog__orb { font-size: 34px; line-height: 1; color: var(--label); }
 .speaker {
-  margin: 0 0 12px;
+  margin: 6px 0 0;
   font-family: var(--num); font-size: 12px;
   color: var(--yellow);
 }
+.dialog__role {
+  margin: 0; font-family: var(--pixel); font-size: 12px;
+  letter-spacing: .04em; color: var(--dim);
+}
+.dialog__presence {
+  margin: auto 0 0; display: flex; align-items: center; gap: 8px;
+  font-family: var(--pixel); font-size: 12px; color: var(--green);
+}
+.dialog__pane { padding: 30px 32px; }
 .dialog__text {
-  margin: 0; max-width: 68ch;
-  font-family: var(--display); font-size: clamp(1.25rem, 2.6vw, 1.75rem);
-  line-height: 1.24; color: var(--ink);
+  margin: 0; max-width: 62ch;
+  font-family: var(--display); font-size: clamp(1.25rem, 2vw, 1.7rem);
+  line-height: 1.35; color: var(--ink);
 }
 .dialog__text.is-typing::after {
   content: "▌"; color: var(--label);
   animation: blink 1s steps(1) infinite;
 }
-.dialog__meta { max-width: 70ch; }
-  display: flex; gap: 30px; flex-wrap: wrap;
-  padding: 14px 28px 20px;
+.dialog__status {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 2px solid var(--bevel-inner);
-  font-family: var(--pixel); font-size: 12px;
-  letter-spacing: .05em; color: var(--dim);
+}
+.dialog__status > div {
+  padding: 14px 20px; display: grid; gap: 6px;
+  border-right: 2px solid var(--bevel-inner);
+}
+.dialog__status > div:last-child { border-right: 0; }
+.dialog__status span {
+  font-family: var(--pixel); font-size: 11px;
+  letter-spacing: .06em; color: var(--label);
+}
+.dialog__status b { font-size: 14px; font-weight: 400; color: var(--ink); }
+@media (max-width: 900px) {
+  .dialog__scene { grid-template-columns: 1fr; }
+  .dialog__identity {
+    border-right: 0; border-bottom: 2px solid var(--bevel-inner);
+    flex-direction: row; align-items: center; flex-wrap: wrap;
+    gap: 12px 20px; padding: 20px;
+  }
+  .dialog__presence { margin: 0; }
+  .dialog__pane { padding: 22px 20px; }
+  .dialog__status { grid-template-columns: 1fr; }
+  .dialog__status > div { border-right: 0; border-bottom: 2px solid var(--bevel-inner); }
+  .dialog__status > div:last-child { border-bottom: 0; }
 }
 
 /* ---------- Skills ---------- */
@@ -531,9 +566,9 @@ button, input, textarea { font: inherit; }
     gap: 10px 12px; padding: 18px;
   }
   .skill-groups { grid-template-columns: minmax(0, 1fr); padding: 20px 16px 24px; gap: 12px; }
-  .dialog__body, .contact-form { padding-left: 18px; padding-right: 18px; }
+  .contact-form { padding-left: 18px; padding-right: 18px; }
   .field-row { grid-template-columns: 1fr; }
-  .dialog__meta, .contact-links { margin-left: 18px; margin-right: 18px; padding-left: 0; padding-right: 0; }
+  .contact-links { margin-left: 18px; margin-right: 18px; padding-left: 0; padding-right: 0; }
   .site-footer { padding: 24px 20px 36px; }
 }
 
@@ -546,7 +581,7 @@ button, input, textarea { font: inherit; }
   .crt, .site-header, .skip-link, .controls { display: none !important; }
   body { background: #fff; color: #000; }
   .win { box-shadow: none; border: 2px solid #000; background: #fff !important; }
-  .win__bar, .dialog__meta { max-width: 70ch; color: #000 !important; background: #fff !important; }
+  .win__bar { max-width: 70ch; color: #000 !important; background: #fff !important; }
   .dialog__text, .section__title, .project__title { color: #000 !important; text-shadow: none; }
   .dialog__text.is-typing::after { content: ""; }
 }
@@ -592,25 +627,6 @@ button, input, textarea { font: inherit; }
 @media (max-width: 640px) {
   .experience__row { grid-template-columns: 1fr; gap: 12px; padding: 20px 16px; }
 }
-
-/* F6: signal log fills the dialog's right half */
-.signal-log {
-  flex: 1; padding: 26px 28px 20px;
-  border-left: 2px solid var(--bevel-inner);
-  display: grid; align-content: start; gap: 14px;
-}
-.signal-log__head {
-  margin: 0 0 4px; font-family: var(--pixel); font-size: 12px;
-  letter-spacing: .06em; color: var(--label);
-}
-.signal-log__head .signal-log__glyph { font-size: 14px; margin-right: 6px; }
-.signal-log div { display: grid; gap: 5px; }
-.signal-log dt { font-family: var(--pixel); font-size: 12px; color: var(--label); letter-spacing: .05em; }
-.signal-log dd { margin: 0; font-size: 14px; color: var(--ink); }
-.signal-log__glyph { font-size: 34px; color: var(--label); }
-.dialog__grid { display: flex; align-items: stretch; }
-.dialog__grid > div:first-child { flex: 1; min-width: 0; }
-@media (max-width: 900px) { .dialog__grid { flex-direction: column; } .dialog__body, .dialog__meta { max-width: none; } .signal-log { border-left: 0; border-top: 2px solid var(--bevel-inner); } }
 
 @media (max-width: 640px) {
   .system-line { white-space: nowrap; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
