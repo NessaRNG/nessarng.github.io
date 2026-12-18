@@ -546,7 +546,7 @@ button, input, textarea { font: inherit; }
   .crt, .site-header, .skip-link, .controls { display: none !important; }
   body { background: #fff; color: #000; }
   .win { box-shadow: none; border: 2px solid #000; background: #fff !important; }
-  .win__bar, .dialog__meta { max-width: 70ch; } color: #000 !important; background: #fff !important; }
+  .win__bar, .dialog__meta { max-width: 70ch; color: #000 !important; background: #fff !important; }
   .dialog__text, .section__title, .project__title { color: #000 !important; text-shadow: none; }
   .dialog__text.is-typing::after { content: ""; }
 }
