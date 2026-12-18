@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discord Quest Automation — Yanesa Ringga</title>
+  <meta name="description" content="A dependency-free Node.js CLI that completes Discord quests on your own account.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg?v=8" type="image/svg+xml">
+  <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css?v=8">
+  <link rel="stylesheet" href="../project.css?v=8">
+</head>
+<body>
+  <a class="skip-link" href="#case-main">Skip to case study</a>
+  <div class="crt" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Yanesa Ringga, back to portfolio">
+        <span class="brand__mark" aria-hidden="true">◆</span>
+        <span class="brand__name">YANESA.RN</span>
+        <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#about">FIELD NOTES</a>
+        <a class="is-current" href="../index.html#work">PROJECTS</a>
+        <a href="../index.html#experience">EXPERIENCE</a>
+        <a href="../index.html#skills">MATERIA</a>
+        <a href="../index.html#contact">NAME ENTRY</a>
+      </nav>
+      <button class="pixel-btn options-toggle" id="options-toggle" type="button" aria-expanded="false" aria-controls="site-controls">OPTIONS</button>
+      <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
+      <div class="controls" id="site-controls">
+        <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+        <div class="swatches" role="group" aria-label="Window color">
+          <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="midnight" aria-label="Midnight window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="emerald" aria-label="Emerald window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page case-page" id="top">
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 07 <span class="sep">//</span> Discord Quest Automation <span class="sep">//</span> <a href="#top">TOP</a> <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+    <section class="win case-hero" aria-labelledby="case-title">
+      <div class="win__bar"><span>FILE 07 — DISCORD QUESTS</span><span class="win__bar-meta">YANESA / 07</span></div>
+      <div class="case-hero__grid">
+        <div>
+          <h1 class="case-title" id="case-title">Discord Quest Automation</h1>
+          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> CLI TOOL</p>
+          <p class="case-tagline">One index.js, no dependencies, and parallel quest handling with isolated failures.</p>
+          <div class="case-tags">
+            <span>Node.js</span>
+            <span>Zero dependencies</span>
+            <span>CLI</span>
+          </div>
+          <div class="case-actions">
+            <a class="pixel-btn pixel-btn--primary" href="https://github.com/NessaRNG/discord-quest-automation" target="_blank" rel="noopener noreferrer">SOURCE CODE</a>
+          </div>
+        </div>
+        <figure class="case-cover">
+          <img src="../assets/shots/discord-quest-console.svg" alt="Discord Quest Automation console output sample" width="1200" height="720">
+          <figcaption>Sample console output from the repository README</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="case-layout">
+      <div class="case-main" id="case-main">
+        <section class="case-block">
+          <h2>OVERVIEW</h2>
+          <p>A dependency-free Node.js CLI that enrolls in and completes Discord quests on your own account. It handles video quests, desktop game quests and activity achievement quests, and runs all active quests in parallel instead of one by one.</p>
+        </section>
+        <section class="case-block">
+          <h2>HOW IT WORKS</h2>
+          <ul>
+            <li>Token comes from <code>TOKEN</code> in the environment or <code>.env</code>, or is discovered read-only from local Discord and browser storage.</li>
+            <li>Each candidate token is validated against <code>GET /users/@me</code>; the token value is never printed.</li>
+            <li>Video quests receive progress updates, game quests keep a heartbeat, and achievement quests use the activity's Discord Says backend.</li>
+            <li>Every quest is isolated: one failure is logged with its HTTP status and body while the others keep running.</li>
+            <li>Leftover logs are cleaned at the start and end of a run, with timestamped English console output.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>MY ROLE</h2>
+          <p>Solo author of the repository: one <code>index.js</code>, the README, <code>package.json</code>, <code>.env.example</code> and the MIT licence. Node 18+ built-in <code>fetch</code> is the only runtime requirement — there are no npm dependencies.</p>
+        </section>
+        <section class="case-block">
+          <h2>CONFIGURATION</h2>
+          <ul>
+            <li><code>DRY_RUN</code> lists quests without enrolling or completing anything.</li>
+            <li><code>LOOP_MINUTES</code> repeats the run on a schedule; <code>0</code> runs once and exits.</li>
+            <li><code>MAX_QUEST_MS</code> caps a single quest at one hour.</li>
+            <li><code>CLAIM_REWARDS</code> is deliberately false because Discord requires an hCaptcha at claim time; rewards are claimed manually in the client.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>GALLERY</h2>
+          <div class="case-gallery case-gallery--wide">
+            <figure><img src="../assets/shots/discord-quest-console.svg" alt="Console output sample from the Discord Quest Automation README" loading="lazy" width="1200" height="720"><figcaption>Sample console output from the repository README</figcaption></figure>
+          </div>
+        </section>
+        <section class="case-block">
+          <h2>SAFETY & LIMITS</h2>
+          <p>The README states plainly that using a user token is against the Discord Terms of Service and may restrict an account. It is intended only for your own account and with that risk accepted. No captcha solver is included. The visual on this page is a mockup of the documented sample output, not a capture of a live account session.</p>
+        </section>
+
+      </div>
+      <aside class="case-aside" aria-label="Project information">
+        <div class="win">
+          <div class="win__bar"><span>FILE INFO</span><span class="win__bar-meta">READ ONLY</span></div>
+          <dl class="facts">
+            <div><dt>SLOT</dt><dd>07</dd></div>
+            <div><dt>PERIOD</dt><dd>2026</dd></div>
+            <div><dt>MY ROLE</dt><dd>Solo</dd></div>
+            <div><dt>EVIDENCE</dt><dd>Public repository and README</dd></div>
+            <div><dt>PLATFORM</dt><dd>Node 18+ or bun</dd></div>
+            <div><dt>DELIVERABLE</dt><dd>Single-file CLI tool</dd></div>
+                        <div><dt>REPOSITORY</dt><dd><a href="https://github.com/NessaRNG/discord-quest-automation" target="_blank" rel="noopener noreferrer">github.com/NessaRNG/discord-quest-automation</a></dd></div>
+          </dl>
+        </div>
+        <div class="win">
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 07</span></div>
+          <nav class="case-pager" aria-label="Other projects">
+            <a href="bic-shrink.html">← Bic-Shrink</a>
+            <a href="beat-em-fold.html">Beat 'Em Fold →</a>
+            <div class="case-files">
+            <a href="beat-em-fold.html">01 Beat 'Em Fold</a>
+            <a href="slime-shooter.html">02 Slime Shooter</a>
+            <a href="granblueparty.html">03 GranblueParty</a>
+            <a href="budgethink.html">04 BudgeThink</a>
+            <a href="resq-disaster-crawler.html">05 ResQ: Disaster Crawler</a>
+            <a href="bic-shrink.html">06 Bic-Shrink</a>
+            <a href="discord-quest-automation.html" class="is-active">07 Discord Quest Automation</a>
+            </div>
+          </nav>
+        </div>
+      </aside>
+    </div>
+    <div class="case-back"><a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO ALL PROJECTS</a></div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-mark">◆ SAVE COMPLETE</span>
+    <span>© <span id="year">2026</span> YANESA RINGGA NOVAL ANDRIANTO</span>
+    <span>BUILT WITH HTML, CSS &amp; A LITTLE MAKO</span>
+  </footer>
+  <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
+  <script src="../app.js?v=8"></script>
+</body>
+</html>

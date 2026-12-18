@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bic-Shrink — Yanesa Ringga</title>
+  <meta name="description" content="An offline PDF and image compressor that lives in the file manager right-click menu.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg?v=8" type="image/svg+xml">
+  <link rel="preload" as="font" href="../assets/fonts/vt323-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/silkscreen-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css?v=8">
+  <link rel="stylesheet" href="../project.css?v=8">
+</head>
+<body>
+  <a class="skip-link" href="#case-main">Skip to case study</a>
+  <div class="crt" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Yanesa Ringga, back to portfolio">
+        <span class="brand__mark" aria-hidden="true">◆</span>
+        <span class="brand__name">YANESA.RN</span>
+        <span class="brand__role">WEB / GAMES / IT SUPPORT</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#about">FIELD NOTES</a>
+        <a class="is-current" href="../index.html#work">PROJECTS</a>
+        <a href="../index.html#experience">EXPERIENCE</a>
+        <a href="../index.html#skills">MATERIA</a>
+        <a href="../index.html#contact">NAME ENTRY</a>
+      </nav>
+      <button class="pixel-btn options-toggle" id="options-toggle" type="button" aria-expanded="false" aria-controls="site-controls">OPTIONS</button>
+      <span class="theme-readout" id="theme-readout">WINDOW: MAKO</span>
+      <div class="controls" id="site-controls">
+        <button class="pixel-btn sound-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+        <div class="swatches" role="group" aria-label="Window color">
+          <button class="swatch is-active" type="button" data-theme="mako" aria-label="Blue mako window" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="midnight" aria-label="Midnight window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="emerald" aria-label="Emerald window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="crimson" aria-label="Crimson window" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="gold" aria-label="Gold window" aria-pressed="false"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page case-page" id="top">
+    <p class="system-line"><span class="dot" aria-hidden="true"></span> PROJECT FILE <span class="sep">//</span> SLOT 06 <span class="sep">//</span> Bic-Shrink <span class="sep">//</span> <a href="#top">TOP</a> <span class="sep">//</span> <a href="../index.html">BACK TO INDEX</a></p>
+    <section class="win case-hero" aria-labelledby="case-title">
+      <div class="win__bar"><span>FILE 06 — BIC-SHRINK</span><span class="win__bar-meta">YANESA / 06</span></div>
+      <div class="case-hero__grid">
+        <div>
+          <h1 class="case-title" id="case-title">Bic-Shrink</h1>
+          <p class="status"><span class="dot dot--green" aria-hidden="true"></span> SHIPPED — DESKTOP &amp; WEB</p>
+          <p class="case-tagline">Shrink a PDF or image to 500 KB, 1 MB or 2 MB — locally, with no upload and no account.</p>
+          <div class="case-tags">
+            <span>Rust</span>
+            <span>PDF</span>
+            <span>Images</span>
+            <span>Offline</span>
+          </div>
+          <div class="case-actions">
+            <a class="pixel-btn pixel-btn--primary" href="https://github.com/Ranwiesiel/bic-shrink" target="_blank" rel="noopener noreferrer">SOURCE CODE</a>
+            <a class="pixel-btn" href="https://ranwiesiel.github.io/bic-shrink/" target="_blank" rel="noopener noreferrer">LIVE DEMO</a>
+          </div>
+        </div>
+        <figure class="case-cover">
+          <img src="../assets/shots/bic-shrink.png" alt="Built-in Compress landing page with the live compression demo" width="1440" height="900">
+          <figcaption>Offline demo page captured from the repository</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="case-layout">
+      <div class="case-main" id="case-main">
+        <section class="case-block">
+          <h2>OVERVIEW</h2>
+          <p>Built-in Compress is an offline compressor that lives in the file manager right-click menu. Drop a PDF or image onto a hard upload limit — 500 KB, 1 MB, 2 MB, or a custom size — without sending the file anywhere.</p>
+          <p>There is no account, no upload and no network code in the shipped product. It searches for the highest quality that fits the target and writes a new <code>-compressed</code> file beside the original.</p>
+        </section>
+        <section class="case-block">
+          <h2>WHAT IT DOES</h2>
+          <ul>
+            <li>Compresses PDFs and JPEG, PNG and WebP images to a target size.</li>
+            <li>Searches quality tiers with a small safety headroom instead of guessing one setting.</li>
+            <li>Keeps PDF pages and selectable text intact; never converts formats.</li>
+            <li>Auto-detects document versus photo content, with a manual override.</li>
+            <li>Warns before touching signed PDFs or animated WebP files and refuses encrypted PDFs.</li>
+            <li>Reports the closest achievable size honestly when a target cannot be met.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>MY ROLE</h2>
+          <ul>
+            <li>Added the offline landing page with an interactive in-browser compression demo (<code>c70d687</code>).</li>
+            <li>Built the Nautilus context-menu extension (<code>5aa1d62</code>) and the Dolphin/KIO service menu (<code>f6764f3</code>).</li>
+            <li>Fixed Nautilus install verification and contained spawn errors (<code>2da1cb4</code>).</li>
+            <li>Worked on the DMS launcher integration and its shared-state and packaging review fixes.</li>
+            <li>Other contributors handled parts of the DMS plugin, GUI and PDF page-preservation work; this was a team repository.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>MEASURED TIMINGS</h2>
+          <p>Measured with the release CLI on the reference Windows host: a 72 KB screenshot reaches 50 KB in about 0.27 s, and a 2.5 MB scanned PDF reaches 500 KB in about 1.2 s. Time scales with source size and target; there is no network round-trip.</p>
+        </section>
+        <section class="case-block">
+          <h2>INTERFACES</h2>
+          <ul>
+            <li>Windows 11 context menu with Compress with Built-in presets.</li>
+            <li>DMS launcher: <code>!shrink 500k scan.pdf</code>, with drag-and-drop onto the DMS bar pill.</li>
+            <li>Dolphin service menu and Nautilus submenu on Linux.</li>
+            <li>Offline documentation site with a live demo, served from <code>docs/</code> with no network calls.</li>
+          </ul>
+        </section>
+        <section class="case-block">
+          <h2>GALLERY</h2>
+          <div class="case-gallery case-gallery--wide">
+            <figure><img src="../assets/shots/bic-shrink.png" alt="Built-in Compress landing page with the live compression demo" loading="lazy" width="1440" height="900"><figcaption>Offline demo page captured from the repository</figcaption></figure>
+          </div>
+        </section>
+        <section class="case-block">
+          <h2>NOTES & LIMITS</h2>
+          <p>Timings come from one reference machine and are not a general benchmark. No download or user figures were recorded. Several modules were authored or revised by other contributors, as the commit history shows.</p>
+        </section>
+
+      </div>
+      <aside class="case-aside" aria-label="Project information">
+        <div class="win">
+          <div class="win__bar"><span>FILE INFO</span><span class="win__bar-meta">READ ONLY</span></div>
+          <dl class="facts">
+            <div><dt>SLOT</dt><dd>06</dd></div>
+            <div><dt>PERIOD</dt><dd>Nov – Dec 2026</dd></div>
+            <div><dt>MY ROLE</dt><dd>Contributor</dd></div>
+            <div><dt>EVIDENCE</dt><dd>Public repository and demo page</dd></div>
+            <div><dt>PLATFORM</dt><dd>Windows 11, Linux, Web</dd></div>
+            <div><dt>DELIVERABLE</dt><dd>CLI, context menus, offline demo</dd></div>
+                        <div><dt>REPOSITORY</dt><dd><a href="https://github.com/Ranwiesiel/bic-shrink" target="_blank" rel="noopener noreferrer">github.com/Ranwiesiel/bic-shrink</a></dd></div>
+          </dl>
+        </div>
+        <div class="win">
+          <div class="win__bar"><span>OTHER FILES</span><span class="win__bar-meta">01 — 07</span></div>
+          <nav class="case-pager" aria-label="Other projects">
+            <a href="resq-disaster-crawler.html">← ResQ: Disaster Crawler</a>
+            <a href="discord-quest-automation.html">Discord Quest Automation →</a>
+            <div class="case-files">
+            <a href="beat-em-fold.html">01 Beat 'Em Fold</a>
+            <a href="slime-shooter.html">02 Slime Shooter</a>
+            <a href="granblueparty.html">03 GranblueParty</a>
+            <a href="budgethink.html">04 BudgeThink</a>
+            <a href="resq-disaster-crawler.html">05 ResQ: Disaster Crawler</a>
+            <a href="bic-shrink.html" class="is-active">06 Bic-Shrink</a>
+            <a href="discord-quest-automation.html">07 Discord Quest Automation</a>
+            </div>
+          </nav>
+        </div>
+      </aside>
+    </div>
+    <div class="case-back"><a class="pixel-btn pixel-btn--primary" href="../index.html#work">BACK TO ALL PROJECTS</a></div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-mark">◆ SAVE COMPLETE</span>
+    <span>© <span id="year">2026</span> YANESA RINGGA NOVAL ANDRIANTO</span>
+    <span>BUILT WITH HTML, CSS &amp; A LITTLE MAKO</span>
+  </footer>
+  <p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
+  <script src="../app.js?v=8"></script>
+</body>
+</html>

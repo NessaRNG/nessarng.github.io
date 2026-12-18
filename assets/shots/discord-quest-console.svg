@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Discord Quest Automation console output</title>
+  <desc id="d">Terminal panel showing the documented dry run and parallel quest run output from the project README.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1130"/>
+      <stop offset="1" stop-color="#05060f"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .dim { fill: #7f86a8; } .cyan { fill: #7cf4ff; } .green { fill: #8ef0a8; }
+      .yellow { fill: #f0e442; } .white { fill: #e6e9f5; }
+    </style>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text class="mono" x="60" y="52" fill="#7cf4ff" font-size="13" letter-spacing="2">DISCORD QUEST AUTOMATION / CONSOLE</text>
+  <text class="mono dim" x="1140" y="52" font-size="12" text-anchor="end">NODE 18+ · ZERO DEPENDENCIES</text>
+
+  <rect x="60" y="76" width="1080" height="580" rx="10" fill="#080a18" stroke="#44466c" stroke-width="2"/>
+  <rect x="60" y="76" width="1080" height="38" rx="10" fill="#141833"/>
+  <circle cx="88" cy="95" r="6" fill="#e83838"/>
+  <circle cx="110" cy="95" r="6" fill="#f0e442"/>
+  <circle cx="132" cy="95" r="6" fill="#5ce46c"/>
+  <text class="mono dim" x="600" y="100" font-size="14" text-anchor="middle">index.js — dry run</text>
+
+  <g class="mono" font-size="16">
+    <text class="cyan" x="88" y="146">$ DRY_RUN = true; node index.js</text>
+    <text class="dim" x="88" y="182">Token source: local storage discovery</text>
+    <text class="white" x="88" y="214">Logged in as watsson69 (id ending ...2272)</text>
+    <text class="white" x="88" y="246">Discord build: 697750</text>
+    <text class="green" x="88" y="278">Found 4 active quest(s) from 90 total.</text>
+    <text class="yellow" x="88" y="322">[DRY RUN] Supremacy: World War 3 [WATCH_VIDEO_ON_MOBILE]</text>
+    <text class="yellow" x="88" y="354">[DRY RUN] STRANGER THAN HEAVEN Prologue Demo Trailer [WATCH_VIDEO]</text>
+    <text class="dim" x="88" y="398">Nothing was enrolled or completed in this mode.</text>
+  </g>
+
+  <line x1="88" y1="424" x2="1112" y2="424" stroke="#44466c" stroke-width="1"/>
+  <text class="mono dim" x="88" y="460" font-size="13">SAMPLE REAL RUN OUTPUT — QUESTS RUN IN PARALLEL</text>
+  <g class="mono" font-size="16">
+    <text class="green" x="88" y="498">Starting Marvel Rivals New Vanguard Dracula [WATCH_VIDEO]</text>
+    <text class="green" x="88" y="530">Starting ARK: Survival Ascended [PLAY_ON_DESKTOP]</text>
+    <text class="green" x="88" y="562">Starting Audible's Exoplanet [ACHIEVEMENT_IN_ACTIVITY]</text>
+    <text class="dim" x="88" y="594">   ARK: Survival Ascended: 15 minute(s) left...</text>
+    <text class="cyan" x="88" y="626">Completed: Audible's Exoplanet</text>
+    <text class="cyan" x="880" y="626">Run finished.</text>
+  </g>
+
+  <text class="mono dim" x="60" y="700" font-size="11">Sample output from the repository README — not a live session. Token value is never printed.</text>
+</svg>
