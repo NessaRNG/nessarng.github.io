@@ -15,10 +15,10 @@ network requests — fonts, cursor, screenshots, and favicon are all local.
 - `projects/slime-shooter.html`
 - `projects/granblueparty.html`
 - `projects/budgethink.html`
-- `projects/resq-disaster-crawler.html`
 - `projects/bic-shrink.html`
 - `projects/discord-quest-automation.html`
-- 
+- `projects/resq-disaster-crawler.html`
+
 `index.html` also has an EXPERIENCE section for Hacktoberfest 2024 and the Apple Foundation Program. Case studies share `styles.css` and add `project.css` for the two-column layout.
 They reuse the same theme swatches and sound toggle through `../app.js`.
 
